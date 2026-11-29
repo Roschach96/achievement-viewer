@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/3f9ed21ce6467888bc4b72d948096c0e14f53b86.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/e5ad13eb4966367c74e86d3c3f9573cefeebad9d.jpg",
       "hidden": true,
-      "percent": "91.1",
+      "percent": "91.0",
       "group": "Base Game"
     },
     "ach_story_2": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/5416e6da7024056619f6a9c4fe518dff20d89f93.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/bea7de2248f28845de6dda88799d8f69e6abafb7.jpg",
       "hidden": false,
-      "percent": "85.6",
+      "percent": "85.5",
       "group": "Base Game"
     },
     "ach_sidequests_milestone": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/701cf6997ea9e3b5db01b4e16c6be3d78d9bc53a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/2e66a528810b39bd77dc323a8a4af4016e31b8b8.jpg",
       "hidden": false,
-      "percent": "61.2",
+      "percent": "61.1",
       "group": "Base Game"
     },
     "ach_miniboss_status_kill": {
