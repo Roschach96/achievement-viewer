@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/d4d46a38e755ac36d8c13c04c620b775cd531660.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/c7778ea6bde292f50441c811b93ac7ee06404d61.jpg",
       "hidden": true,
-      "percent": "35.4",
+      "percent": "35.5",
       "group": "Base Game"
     },
     "BOSS_TAKEDOWN_BRONZE": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/9e584cd3561400747d9327860c91dc9cf087559e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/a2dbfcf4d034caa79469659d517ec1338977e15d.jpg",
       "hidden": false,
-      "percent": "38.0",
+      "percent": "38.1",
       "group": "Base Game"
     },
     "DAMAGE_DEALT_BRONZE": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/587ca9c671485fdee6823bab1cb635cd799695bd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/3290ae972f4b21516e4b4ee4dca992ee59fadcb2.jpg",
       "hidden": false,
-      "percent": "82.7",
+      "percent": "82.8",
       "group": "Base Game"
     },
     "DAMAGE_DEALT_GOLD": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/a6fb2d60b81c9d1634818fe9b4afe6ab521fa4ec.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/e84937a244bf84064064edc9a9cc55004e9d1eaa.jpg",
       "hidden": false,
-      "percent": "73.8",
+      "percent": "73.9",
       "group": "Base Game"
     },
     "ENEMY_DESTROY_GOLD": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/a0f43e29458f66e38959de396eda535385c28a38.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/bfae61170e6eb8c9d7c56c03421ea60ff07e3ca5.jpg",
       "hidden": false,
-      "percent": "30.0",
+      "percent": "30.1",
       "group": "Base Game"
     },
     "ENEMY_DESTROY_SILVER": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/95b07a1fc03b6a7264746a00087c0a9ff128719d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/e164384feae9ac1a26a5ef6a6ad7420b0045efb6.jpg",
       "hidden": false,
-      "percent": "45.3",
+      "percent": "45.4",
       "group": "Base Game"
     },
     "FINISH_GAME": {
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/8fd1190a9fc26a214968d654766910bad7d5ab17.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/c191419e6447dae9b7263a142e415d241211b925.jpg",
       "hidden": false,
-      "percent": "11.9",
+      "percent": "12.0",
       "group": "Base Game"
     },
     "FINISH_GAME_DIFF_MAX": {
@@ -612,7 +612,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/14ef980fd035854abc6c1cc36c59c30cab0a607e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/435e253cdc0635af27339e85dc87d797065b0a56.jpg",
       "hidden": false,
-      "percent": "17.4",
+      "percent": "17.5",
       "group": "Base Game"
     },
     "SENTINEL_JAVELIN_DAMAGE": {
@@ -639,7 +639,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/ccef5933b70c037a4dff276560d000e3e87aead1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/201ce964fd7c6dec9444ae4205f62f9c2983ce31.jpg",
       "hidden": false,
-      "percent": "70.4",
+      "percent": "70.5",
       "group": "Base Game"
     },
     "UNTOUCHED_BOSS": {
@@ -720,7 +720,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/e5d06012af5c40da6717afe6952cb25f00196bf7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/9fe9e1858b5cc34d6e223b763b7174708d12a24a.jpg",
       "hidden": true,
-      "percent": "15.3",
+      "percent": "15.4",
       "group": "Base Game"
     },
     "ALFRED_REBOOT": {
@@ -729,7 +729,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/1fd7597f2e49ba9b8b7da51136481c79ed17e3bc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/cad9810acd232c5153f6ddc97b75c7865d977bf3.jpg",
       "hidden": true,
-      "percent": "12.0",
+      "percent": "12.1",
       "group": "Base Game"
     },
     "ENDLESS_UNLOCK": {
@@ -747,7 +747,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/1e847ed7b7670805c51c05e24d7d369f785f85f7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/1e3e5d448bc179e0333d8c181bc97b44d23430fb.jpg",
       "hidden": false,
-      "percent": "9.5",
+      "percent": "9.6",
       "group": "Base Game"
     },
     "ENDLESS_MUTATOR": {
