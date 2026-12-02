@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/dc582fdbd590b1f82d775a6206b00da9259ceb66.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/0e9ee18865ea5404198e0f9487ba261ab3c0768c.jpg",
       "hidden": true,
-      "percent": "77.1",
+      "percent": "77.2",
       "group": "Base Game"
     },
     "ach_story_4": {
@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/757c325c6d2bbe36f141a36312bdf4f2f7882f86.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/4305fe5064792619cccade09d891ab789c1d9694.jpg",
       "hidden": true,
-      "percent": "65.0",
+      "percent": "65.1",
       "group": "Base Game"
     },
     "ach_story_5": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/fcedde261aae2188ef040b44874300f594a968ca.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/447831f353741eed5b30b9073b71709ed458ed3c.jpg",
       "hidden": false,
-      "percent": "49.1",
+      "percent": "49.2",
       "group": "Base Game"
     },
     "ach_legendary_item": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/e5e47bae148cb1b96c6db6eb61bbede09d9c633b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/b299b19e97d99a3c5d18da42431a7bfa86f049ed.jpg",
       "hidden": false,
-      "percent": "65.4",
+      "percent": "65.5",
       "group": "Base Game"
     },
     "ach_collectibles_2": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/08b4a0d17beeefdca80d3550c82cfe4ee45889eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/680420/37278442cd0fa3fb559afda4bc5ae266e9188843.jpg",
       "hidden": false,
-      "percent": "5.5",
+      "percent": "5.6",
       "group": "Base Game"
     },
     "ach_ae_spider": {
