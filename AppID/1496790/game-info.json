@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/94b5042b15a83dfe9e10919e2312acda7962a5f7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/2b46a8a61facf68d29cfa35ef08954f769adacb6.jpg",
       "hidden": true,
-      "percent": "28.2",
+      "percent": "28.3",
       "group": "Base Game"
     },
     "MYSTERY_06": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/e0a2b9e832b3b2f166f4cfa227175f4de7749868.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/1125ceeb545b81211b5d7825a283b8966ad13e70.jpg",
       "hidden": true,
-      "percent": "24.2",
+      "percent": "24.3",
       "group": "Base Game"
     },
     "FREEZE_1": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/6eea51db8f86dfa6a142e413e64c4dfdfab4cb29.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/49411a8f4352e68999ea790123cd0a66b54ddcf8.jpg",
       "hidden": true,
-      "percent": "40.5",
+      "percent": "40.6",
       "group": "Base Game"
     },
     "CLAYFACE_1": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/007fc9deb820842e8d8bb3900dffff863282328e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/a39b8faaa4254b90cde1ba8e45898a538ae8b68c.jpg",
       "hidden": true,
-      "percent": "33.1",
+      "percent": "33.2",
       "group": "Base Game"
     },
     "ALL_VILLAIN": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/2632caaefc2fef95247c742423be7273053ac034.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/c481e1867613c3ed73557f218a94fc72d56f9d70.jpg",
       "hidden": false,
-      "percent": "6.9",
+      "percent": "7.0",
       "group": "Base Game"
     },
     "KNIGHTHOOD_1": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/e8976e19c957ee054e28f940779ee97406837e08.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/3106dd7b8bc4fa13cff87c02e679d280a28d243e.jpg",
       "hidden": true,
-      "percent": "12.2",
+      "percent": "12.3",
       "group": "Base Game"
     },
     "HERO_PROGRESSION_1": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/25281637fb38c177f53de1c32331384dd6df58d2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/26039d1622756156a06bad3fce795b152f66d75e.jpg",
       "hidden": false,
-      "percent": "20.3",
+      "percent": "20.4",
       "group": "Base Game"
     },
     "DEFEAT_LOS_1": {
@@ -387,7 +387,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/5b5aac6ed0bae339c0d5ad10355091a9b2bbb1dc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/3fbd4b966dce50cecb34fc7afecb1d879d012140.jpg",
       "hidden": false,
-      "percent": "26.9",
+      "percent": "27.0",
       "group": "Base Game"
     },
     "CRAFTING_MOD_CHIPS": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/224e63034fe263bd97ebf968927f4064ccabcb05.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1496790/a11cbc1674ab62785d8a8d7fdef90a765bb3ac23.jpg",
       "hidden": false,
-      "percent": "8.3",
+      "percent": "8.4",
       "group": "Base Game"
     },
     "MYSTERY_07": {

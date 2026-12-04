@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/76a6a6ec262d646d119549d904fd149be9611755.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/adba15f2ea9cdb34b743fd0e9cb2b2e52090dd5a.jpg",
       "hidden": true,
-      "percent": "17.9",
+      "percent": "18.0",
       "group": "Base Game"
     },
     "trophy_05_level5_complete": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/42a3d5d1b495df97bfc70dcf828db7b02dd61c11.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/adba15f2ea9cdb34b743fd0e9cb2b2e52090dd5a.jpg",
       "hidden": false,
-      "percent": "10.3",
+      "percent": "10.4",
       "group": "Base Game"
     },
     "trophy_08_keeper_event": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/777bed54232532499f6e9a001ae57d0088889146.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/adba15f2ea9cdb34b743fd0e9cb2b2e52090dd5a.jpg",
       "hidden": true,
-      "percent": "34.1",
+      "percent": "34.2",
       "group": "Base Game"
     },
     "trophy_14_aerial_control": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/101daa3a26f8153de81b19f8d14c0b008e1aca33.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/adba15f2ea9cdb34b743fd0e9cb2b2e52090dd5a.jpg",
       "hidden": false,
-      "percent": "33.4",
+      "percent": "33.5",
       "group": "Base Game"
     },
     "trophy_33_mine_kill_special": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/a2c57282953581ff649311a38c4b09580378e354.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/adba15f2ea9cdb34b743fd0e9cb2b2e52090dd5a.jpg",
       "hidden": true,
-      "percent": "7.7",
+      "percent": "7.8",
       "group": "Base Game"
     },
     "trophy_38_summiter": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/0ef664971b2830689553628cecbfb046a7b26bd5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1230530/adba15f2ea9cdb34b743fd0e9cb2b2e52090dd5a.jpg",
       "hidden": false,
-      "percent": "8.4",
+      "percent": "8.5",
       "group": "Base Game"
     }
   },
