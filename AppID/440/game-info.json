@@ -2817,7 +2817,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/a211b21f62275959a791ee7e3ab42393ec07baf4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/1ddd249e6ce9192f7b2a4122246442b245983ea4.jpg",
       "hidden": false,
-      "percent": "10.6",
+      "percent": "10.5",
       "group": "Demoman"
     },
     "TF_DEMOMAN_TAUNT_KILL": {
@@ -3627,7 +3627,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/c838026ddbcdb25a2b614d5fd8043d40072babc2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/3cbff38aab9346c884b92310a2e0ab35e6bb5fdf.jpg",
       "hidden": false,
-      "percent": "8.1",
+      "percent": "8.0",
       "group": "Doomsday"
     },
     "TF_MAPS_DOOMSDAY_DENY_NEUTRAL_PICKUP": {
