@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1859430/3d24e7aa3704183d811d0dac308289b0665335fb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1859430/05b9cb17bf8d81bb9b356d1ae4570bc0025df743.jpg",
       "hidden": false,
-      "percent": "22.7",
+      "percent": "22.8",
       "group": "Base Game"
     },
     "HOSEKI": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1859430/e40257a62a3313bfa9355a6813a4131f207f02f7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1859430/64d3ee6664bfb7def0b528e6bb666dac187f644f.jpg",
       "hidden": false,
-      "percent": "59.3",
+      "percent": "59.4",
       "group": "Base Game"
     },
     "SYAYO": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1859430/db198cd15cb03e601b6d17f0749b6aec09900257.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1859430/a863a944be95f3ac2ba6365d4157daa92c8d1b23.jpg",
       "hidden": false,
-      "percent": "27.6",
+      "percent": "27.7",
       "group": "Base Game"
     },
     "SOSHIN": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1859430/e17000efd37341110526a704a34b955d383fe994.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1859430/5976abdb2d69f6bfa273acf3c23fee551350fbc7.jpg",
       "hidden": false,
-      "percent": "6.4",
+      "percent": "6.3",
       "group": "Base Game"
     },
     "TASSEI": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1859430/eb5c0988ee0564a5816a5382050eafcc5736eaf7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1859430/d966bd162759fa5bdc72d61d2b52894e28f852b6.jpg",
       "hidden": false,
-      "percent": "9.1",
+      "percent": "9.0",
       "group": "Base Game"
     }
   },
