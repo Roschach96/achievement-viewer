@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/4e7288e2a640cabf093f5c688f050dc7bb34e1ab.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/fd8cdf85099c45a2c47d33ffb6b5358d7fdac86b.jpg",
       "hidden": true,
-      "percent": "79.4",
+      "percent": "79.3",
       "group": "Base Game"
     },
     "Kill_Sin_Sloth": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/a22bdbe0ba80c6bb412e5f614d685cbf21579774.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/013b34321d82d44f33c2df0244b7f7e93c7c08ae.jpg",
       "hidden": true,
-      "percent": "32.9",
+      "percent": "32.8",
       "group": "Base Game"
     },
     "Collect_Hollow_Flame": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/9e7ec0650b5ef094a4388de3c82556ef61de128f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/017865340249c41425be92f3168a07ef799c1c3e.jpg",
       "hidden": true,
-      "percent": "11.9",
+      "percent": "11.8",
       "group": "Base Game"
     },
     "Upgrade_Weapon_First": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/2f0b80b69dafcb84a271d904c096f0d1c379789c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/77264a9f55aa603cdfa4a01348086c415a389251.jpg",
       "hidden": false,
-      "percent": "57.4",
+      "percent": "57.5",
       "group": "Base Game"
     },
     "Upgrade_Weapon_Max": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/77460995520f045b31ffc9d2eacc109d91c38a28.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/edfcb2321a8aa22ec5789b444194ab4051acde49.jpg",
       "hidden": false,
-      "percent": "32.9",
+      "percent": "32.8",
       "group": "Base Game"
     },
     "Game_CompleteNormal": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/fae996ab8ae899ff26a8a7b52a7f6cf5cfc02180.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/5657eae6c4f752b58524d7e83b88a9093fe1edab.jpg",
       "hidden": false,
-      "percent": "13.6",
+      "percent": "13.5",
       "group": "Base Game"
     },
     "Crucible_Wave_50": {
