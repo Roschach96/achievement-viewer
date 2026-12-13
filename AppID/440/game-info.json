@@ -1089,7 +1089,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/8554257692075d010a27e2c78160456cdcf8efa7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/899028390313c6a31ed8d81652507e66438ce862.jpg",
       "hidden": false,
-      "percent": "13.6",
+      "percent": "13.7",
       "group": "Heavy"
     },
     "TF_HEAVY_FIRST_TO_CAP": {
@@ -1710,7 +1710,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/cf99274708930edba27a9c21215775c0d7220259.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/4c9c2837648df928a14dc150098830c7323ea760.jpg",
       "hidden": false,
-      "percent": "17.8",
+      "percent": "17.9",
       "group": "Sniper"
     },
     "TF_SNIPER_HEADSHOT_POST_INVULN": {
@@ -2052,7 +2052,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/108f5d9c3afe5ed82c68600ea7353eccf0eb8ebb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/fbcb7b80e90bffb8f549bb6b3288c32697ddea0c.jpg",
       "hidden": false,
-      "percent": "19.0",
+      "percent": "19.1",
       "group": "Spy"
     },
     "TF_SPY_BACKSTAB_GRIND": {
@@ -3708,7 +3708,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/3915c6ac94b059b3af95a84febe589260137b7e3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/3f724208d4c27ebed40b91c0109bb65630b36600.jpg",
       "hidden": false,
-      "percent": "5.9",
+      "percent": "6.0",
       "group": "Pyro"
     },
     "TF_MVM_EARN_MONEY_BONUS": {
@@ -4572,7 +4572,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/3217ad450114c3ca108984cf717f043a7bc3ba33.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/9fc57b7547c5d0a53402e361c93441a9cdd35799.jpg",
       "hidden": false,
-      "percent": "4.9",
+      "percent": "5.0",
       "group": "Halloween"
     },
     "TF_HALLOWEEN_DOOMSDAY_SCORE_GOALS": {
