@@ -1,7 +1,7 @@
 {
   "appid": "368260",
   "name": "Marvel's Midnight Suns",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/header.jpg?t=1793747209",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/header.jpg?t=1797351565",
   "achievements": {
     "CODA_ACHIEVEMENT_001": {
       "name": "Lilith Returns",
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/af728274db37d82de9935688790c51d15a9cbabc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/24d1b92f0b932673d0215a76f36771f6b1b90420.jpg",
       "hidden": true,
-      "percent": "18.5",
+      "percent": "18.6",
       "group": "Base Game"
     },
     "CODA_ACHIEVEMENT_015": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/8cb1fe2a9db841de498916edbd92f7ab1123527a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/24d1b92f0b932673d0215a76f36771f6b1b90420.jpg",
       "hidden": false,
-      "percent": "32.7",
+      "percent": "32.8",
       "group": "Base Game"
     },
     "CODA_ACHIEVEMENT_052": {
@@ -378,7 +378,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/e1bad693ce13b38faa118be7edfc0d72b11da8c3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/24d1b92f0b932673d0215a76f36771f6b1b90420.jpg",
       "hidden": false,
-      "percent": "31.8",
+      "percent": "31.9",
       "group": "Base Game"
     },
     "CODA_ACHIEVEMENT_057": {

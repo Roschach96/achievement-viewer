@@ -1,7 +1,7 @@
 {
   "appid": "2129530",
   "name": "REANIMAL",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/4cdda917a0155258a2e7909d7869f35d8f980f96/header.jpg?t=1795697623",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/4cdda917a0155258a2e7909d7869f35d8f980f96/header.jpg?t=1797343008",
   "achievements": {
     "CompletePelicanQuest": {
       "name": "Tarred and Feathered",
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/732bbf5f0140c87d2456987b2d0b820f4453244e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/bf928baa4470807f00367b05419cb07b68706fc4.jpg",
       "hidden": false,
-      "percent": "34.0",
+      "percent": "34.1",
       "group": "The Prisoner"
     },
     "DLC1MercyKill": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/57d2a826ab4964aa3c7f6b63dab7e0d6cdc91b8e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/cf636e24c59a17e092950e0b218a309d19c3d431.jpg",
       "hidden": false,
-      "percent": "16.9",
+      "percent": "17.0",
       "group": "The Prisoner"
     },
     "DLC1CraterView": {
@@ -371,6 +371,96 @@
       "hidden": false,
       "percent": "6.1",
       "group": "The Prisoner"
+    },
+    "DLC2Completed": {
+      "name": "One to Go",
+      "description": "Complete 'Red Flags' DLC",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/7162d1437e422a06d152723e055d8867a7052e64.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/a4894f0215be5683aa14113cec3a5e4db41ebb88.jpg",
+      "hidden": false,
+      "percent": "24.2",
+      "group": "Red Flags"
+    },
+    "DLC2SecretCode": {
+      "name": "The Prisoner Enigma",
+      "description": "Enter the secret code from 'The Prisoner' and claim your rewards",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/65bccb1772fb59e7625df3f5b93c89cf9a41d13f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/175b70efce77d99108ca343b52eb61744a1ad2d6.jpg",
+      "hidden": true,
+      "percent": "3.9",
+      "group": "Red Flags"
+    },
+    "DLC2MailTubes": {
+      "name": "Tubey's First Adventure",
+      "description": "Send all 6 mail tubes on their merry way",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/79e957b9924ac4b4b434a34addfc1035b1b12982.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/e19680adb48473a0dc33ddb8324eb51ac21cc04e.jpg",
+      "hidden": false,
+      "percent": "0.7",
+      "group": "Red Flags"
+    },
+    "DLC2SneakyMimics": {
+      "name": "Master of Mimics",
+      "description": "Defeat 6 of those sneaky little Mimics",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/87ce65e69bcf560a7ef20c78e899d967ffe11381.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/b90b9c1ae985d16cc0384fb30d3ece6effa00a72.jpg",
+      "hidden": true,
+      "percent": "0.7",
+      "group": "Red Flags"
+    },
+    "DLC2TicketDispenser": {
+      "name": "Tickety Boo",
+      "description": "Take 6 tickets from the dispenser in the foyer",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/01e6051d99fecb85f9abfb9bd5c99153ab9332a4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/8c31934c806ab8698926a078c76522f9375abee0.jpg",
+      "hidden": false,
+      "percent": "18.9",
+      "group": "Red Flags"
+    },
+    "DLC2FleshyGrowths": {
+      "name": "Death to Personal Growth",
+      "description": "Use the axe to cut away 6 fleshy growths",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/3ddcc6fa3ea37e860d08cd459cd5574e587e6558.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/53cc5f3daec034957602a2f9f4a80b20df35f30f.jpg",
+      "hidden": true,
+      "percent": "1.1",
+      "group": "Red Flags"
+    },
+    "DLC2SneakyMaze": {
+      "name": "Spotless Record",
+      "description": "Complete the maze without being spotted",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/80e8383b578b3e8207b70f3936d5ad346015c597.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/3c87ef1badef7e9673b72899e996d7f1e293fe82.jpg",
+      "hidden": true,
+      "percent": "28.9",
+      "group": "Red Flags"
+    },
+    "DLC2SecurityFight": {
+      "name": "Manual Override",
+      "description": "Wake & fight the CCTV Mimics before turning on the power",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/29ab0eacd41fd20e046683fdf79e67ea0263f1cd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/432cabfa815728cbd044e00197edd63477329942.jpg",
+      "hidden": true,
+      "percent": "15.7",
+      "group": "Red Flags"
+    },
+    "DLC2PlungerKill": {
+      "name": "Déja Poo",
+      "description": "Defeat a Mimic using the plunger",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/7c43742626ce0f9e2a0f73078a0bc9cde112e89d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/0c529c95553d36325e5c2ccdee32550b6607a54f.jpg",
+      "hidden": true,
+      "percent": "1.8",
+      "group": "Red Flags"
+    },
+    "DLC2ToiletSit": {
+      "name": "Performance Anxiety",
+      "description": "Sit on the toilet while the security cameras look on",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/8eec2968ddfd4d09d4bac59665031c6c7501f658.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/4a4411ce0c9f2201369b541595e20746ad2c58f5.jpg",
+      "hidden": true,
+      "percent": "21.4",
+      "group": "Red Flags"
     }
   },
   "platform": null,

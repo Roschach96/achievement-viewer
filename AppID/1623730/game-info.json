@@ -1,7 +1,7 @@
 {
   "appid": "1623730",
   "name": "Palworld",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
   "achievements": {
     "Pal_Achievement_1": {
       "name": "Hillside Sovereign",
@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/31f82fc3fe2150c4edb78788d0817c59692866ab.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/6b4313d07f298b341b867aaeb371f1ff1ac06055.jpg",
       "hidden": true,
-      "percent": "73.0",
+      "percent": "72.9",
       "group": "Base Game"
     },
     "Pal_Achievement_2": {
@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/6c71aedbb272a0d87a565d250cdf42eaf73776e1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/02d774c1bbf88ba1a023b71381b179c60a6cfc9d.jpg",
       "hidden": true,
-      "percent": "51.2",
+      "percent": "51.1",
       "group": "Base Game"
     },
     "Pal_Achievement_3": {
@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/20df0a9ab57794a9417daf737bd7b2360e08e921.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/7bd5d93dae9b09073cdca6c8ce0ca3bd4bd3300d.jpg",
       "hidden": true,
-      "percent": "36.0",
+      "percent": "35.9",
       "group": "Base Game"
     },
     "Pal_Achievement_4": {
@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/b956caa29cdb30af1de837ecedbdb50862c2fb4a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/3c1563349e7b1e2d8cc4208e6b23cd00c5a4b88c.jpg",
       "hidden": true,
-      "percent": "40.2",
+      "percent": "40.1",
       "group": "Base Game"
     },
     "Pal_Achievement_5": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/6832ae260dca45c56b64f9144bddb7ecb961e607.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/16763be3321f3df92caa846207c831442d0c356f.jpg",
       "hidden": false,
-      "percent": "92.5",
+      "percent": "92.4",
       "group": "Base Game"
     },
     "Pal_Achievement_7": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/7d8d2321fb6e1fe51beff6f078ee9a06ac46bf9f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/acb099b18be199b9d1e73c9d6aab0370ede90742.jpg",
       "hidden": false,
-      "percent": "81.6",
+      "percent": "81.5",
       "group": "Base Game"
     },
     "Pal_Achievement_8": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/b5f72f2c4ff91f493ffab3b437317c92a289be15.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/570a051956b67df04d82c217c4bff7448b02f7d4.jpg",
       "hidden": false,
-      "percent": "76.2",
+      "percent": "76.1",
       "group": "Base Game"
     },
     "Pal_Achievement_9": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/2308a9900f12b3cdf8bc7f1229bc4b2488a4fcb3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/cfb0bfce18600d5b8027cbe9c8adadab2952f29b.jpg",
       "hidden": false,
-      "percent": "62.6",
+      "percent": "62.5",
       "group": "Base Game"
     },
     "Pal_Achievement_10": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/1e563b90a76ab22e938ddac69e039311cd129ab8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/739a7842dfbeebeefe216d19af84a46cb8294327.jpg",
       "hidden": false,
-      "percent": "45.3",
+      "percent": "45.1",
       "group": "Base Game"
     },
     "Pal_Achievement_11": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/f0c8fd04fb3643d2b4cf703223ce858c03df2690.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/9f7102af4f5879490be0522395ee28ce22902aca.jpg",
       "hidden": true,
-      "percent": "14.0",
+      "percent": "13.9",
       "group": "Base Game"
     },
     "Pal_Achievement_15": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/8274c3e1a06abdfc07fa46b1d7067e71faa7d222.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/485c214c00e01c34056d090f43d9e58d9ac29c4e.jpg",
       "hidden": false,
-      "percent": "18.0",
+      "percent": "17.9",
       "group": "Base Game"
     },
     "Pal_Achievement_17": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/aa227fb57af11d928daffeb6ff061c8ead41b5b3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/22b42db0dd58e2b49eb4a208b8a22702afc3cd70.jpg",
       "hidden": true,
-      "percent": "22.2",
+      "percent": "22.1",
       "group": "Base Game"
     },
     "Pal_Achievement_20": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/579f957ff49de19c1568b2216781a3d3e48b8656.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/9d9f4ea196ef2c5824b4a5b3c2e59ac653f5efda.jpg",
       "hidden": true,
-      "percent": "25.6",
+      "percent": "25.5",
       "group": "Base Game"
     },
     "Pal_Achievement_22": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/bbbfad9761a225f324e9274fa05f2e0a09eedf4e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/7d26be1d00ef62b45a4b8b07509a913476a1d1ce.jpg",
       "hidden": false,
-      "percent": "13.8",
+      "percent": "13.7",
       "group": "Base Game"
     },
     "Pal_Achievement_26": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/3068ecbb6c6339587646b92db5f41f58aaffa03a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/1c8074278f73364c75c0d7bdc2b331cad6bb2096.jpg",
       "hidden": false,
-      "percent": "29.6",
+      "percent": "29.5",
       "group": "Base Game"
     },
     "Pal_Achievement_28": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/456e89be03e74b450597e88e0886cb62c26ebe4e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/873efeab09c76d86a2567c181fb8a95f8d3f4744.jpg",
       "hidden": false,
-      "percent": "27.8",
+      "percent": "27.7",
       "group": "Base Game"
     },
     "Pal_Achievement_31": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/2c4f240cfc43182301fbfdb8e55da274f9d70ac1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/e41de4192cb7f19641054bab4a07ddd6ba5097ff.jpg",
       "hidden": false,
-      "percent": "23.5",
+      "percent": "23.4",
       "group": "Base Game"
     },
     "Pal_Achievement_36": {
@@ -477,7 +477,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/e4e30fc1410ab04a26c4db42bdb456b28574be8a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/d7c9d86e72f66e76df7f66ab481efc64efdb086e.jpg",
       "hidden": false,
-      "percent": "6.4",
+      "percent": "6.3",
       "group": "Base Game"
     },
     "Pal_Achievement_54": {
@@ -486,7 +486,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/9edaadd29cebda565170a793ca23f0feccc9c760.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/e96c44944d6a722d1fa56f84058971f86d2bb7de.jpg",
       "hidden": false,
-      "percent": "10.3",
+      "percent": "10.2",
       "group": "Base Game"
     },
     "Pal_Achievement_55": {
@@ -522,7 +522,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/9aea6e840209b4f6265281cf4e4ace2e1bbc0ee4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/d8271978905a5e26ad04f7330309d711b3d4267d.jpg",
       "hidden": false,
-      "percent": "1.6",
+      "percent": "1.7",
       "group": "Base Game"
     },
     "Pal_Achievement_59": {
@@ -677,6 +677,87 @@
       "hidden": true,
       "percent": "11.1",
       "group": "Base Game"
+    },
+    "Pal_Achievement_76": {
+      "name": "Earning Her Respect",
+      "description": "Joined forces with Zoe & Grizzbolt",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/21072130c108d18cc3c56111d0543e69c9e67ee8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/8d35e30d7f9195eeedcf1e789822d18ee78352cc.jpg",
+      "hidden": true,
+      "percent": "0.1",
+      "group": "Palworld - Side by Side"
+    },
+    "Pal_Achievement_77": {
+      "name": "Departing the Dark Woods",
+      "description": "Joined forces with Lily & Lyleen",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/bcb20364e813fb5ab2747e21ebeed919e1d4830d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/44c02df2cf41b3753b40582af18cd6bfdb5a1301.jpg",
+      "hidden": true,
+      "percent": "0.1",
+      "group": "Palworld - Side by Side"
+    },
+    "Pal_Achievement_78": {
+      "name": "The Distant Peak",
+      "description": "Joined forces with Axel & Orserk",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/642d263999c1c6a4ea5e433db53e0955185de38a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/91c4426f860971218366966735487a75326f7a20.jpg",
+      "hidden": true,
+      "percent": "0.0",
+      "group": "Palworld - Side by Side"
+    },
+    "Pal_Achievement_79": {
+      "name": "Survival of the Fittest",
+      "description": "Joined forces with Marcus & Faleris",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/a2ae726e2122a2c9316ab0aa6c0dcf4a7df26d23.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/7baecc9b5c810dd9dff864837c7327a4a5851d04.jpg",
+      "hidden": true,
+      "percent": "0.0",
+      "group": "Palworld - Side by Side"
+    },
+    "Pal_Achievement_80": {
+      "name": "Research Subject",
+      "description": "Joined forces with Victor & Shadowbeak",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/3e5e0b1170f725b7653c3a1f45b672b95e257688.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/b1bb4a701a12e239cbf9704562d9d7c505346e45.jpg",
+      "hidden": true,
+      "percent": "0.0",
+      "group": "Palworld - Side by Side"
+    },
+    "Pal_Achievement_81": {
+      "name": "The Flow of Time",
+      "description": "Joined forces with Saya & Selyne",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/146de1c9ad3e1fc00f8570007d33d842c64719de.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/ecbabdb7480b0c6e58866ca3f54a9851d6297b5b.jpg",
+      "hidden": true,
+      "percent": "0.0",
+      "group": "Palworld - Side by Side"
+    },
+    "Pal_Achievement_82": {
+      "name": "A Noble Pursuit",
+      "description": "Joined forces with Bjorn & Bastigor",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/ec5055b0dc7e835713b1f3213b2fa59a873021be.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/3dc5e955f88b6e3f4c7222c6de65db2013683101.jpg",
+      "hidden": true,
+      "percent": "0.0",
+      "group": "Palworld - Side by Side"
+    },
+    "Pal_Achievement_83": {
+      "name": "Spring Breezes Bring the Dawn",
+      "description": "Joined forces with Auri & Shaolong",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/e2ae10e711a9520c09558766a8b46f5ecacfde84.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/caf9633f4a222d0156faaf19e2bd621d93b63444.jpg",
+      "hidden": true,
+      "percent": "0.1",
+      "group": "Palworld - Side by Side"
+    },
+    "Pal_Achievement_84": {
+      "name": "A Precious Present",
+      "description": "Joined forces with Astralym",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/56fd1b82f4bdd6da00af4192f144209d3c8c4cc8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1623730/94b9dd4783d7e18ffa8107b5c1d5a2e330cdd169.jpg",
+      "hidden": true,
+      "percent": "0.1",
+      "group": "Palworld - Side by Side"
     }
   },
   "platform": null,
