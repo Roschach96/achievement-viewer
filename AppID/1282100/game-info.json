@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/9b2690565b42df570057cdb65165d1a9827c1d4e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": true,
-      "percent": "55.5",
+      "percent": "55.4",
       "group": "Base Game"
     },
     "Meet_Flautist": {
@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/072f27f9f86758e11850011eadd20c8460f10c52.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": true,
-      "percent": "63.2",
+      "percent": "63.1",
       "group": "Base Game"
     },
     "Meet_Meidra": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/4e64d617fe5f42e91d4c769b0d66824b1951b41b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": true,
-      "percent": "29.9",
+      "percent": "29.8",
       "group": "Base Game"
     },
     "Defeat_Corrupted_Ravager": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/04e0d5f208a1fae06d5189328830682f6dd1b480.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": true,
-      "percent": "44.1",
+      "percent": "44.0",
       "group": "Base Game"
     },
     "Defeat_Final_Boss": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/1d7923cf61e15336a235518c15f8259c55c53fd7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": true,
-      "percent": "38.6",
+      "percent": "38.5",
       "group": "Base Game"
     },
     "Defeat_Special_Enemies": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/6b15b9ccb5f2b5a26a5aec4c24faacf2e098ecf9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": true,
-      "percent": "40.8",
+      "percent": "40.7",
       "group": "Base Game"
     },
     "Defeat_Boss_No_Damage": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/dd3bb04891a7760dd0e7b65017573c4ee377bfce.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "28.5",
+      "percent": "28.4",
       "group": "Base Game"
     },
     "Obtain_Melee_Weapons_B": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/fcb971d391918b19d951d9bdb755dde93b96d6d4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "15.4",
+      "percent": "15.3",
       "group": "Base Game"
     },
     "Obtain_Archetype": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/bdd753ad6d2a612f32b92eff0d34973722481e4f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "57.4",
+      "percent": "57.3",
       "group": "Base Game"
     },
     "Obtain_Archetype_Secret": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/6060a3adb800e4e9ae0478b93043da90ea265018.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": true,
-      "percent": "49.1",
+      "percent": "49.0",
       "group": "Base Game"
     },
     "Obtain_Archetype_Level": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/96a0dc536bd975e3da4cd1ef9a1a8dfbb1e01e7d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "37.0",
+      "percent": "36.9",
       "group": "Base Game"
     },
     "Obtain_Traits_C": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/e65f31ccccdfe5a5851b6fd5c8481118b3f7505f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "37.2",
+      "percent": "37.1",
       "group": "Base Game"
     },
     "Obtain_Scrap_B": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/f3ed2cddbccf702337d3ced11235db1d753925f7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "15.6",
+      "percent": "15.5",
       "group": "Base Game"
     },
     "Obtain_Nightweaver_Item": {
@@ -324,7 +324,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/6a59df7c19b075ba1c9365b76e174cc5633b4e2e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": true,
-      "percent": "40.6",
+      "percent": "40.5",
       "group": "Base Game"
     },
     "Obtain_Boss_Alt_Reward": {
@@ -387,7 +387,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/875a3cd205db05e167e00c5869a4617b9bfb261f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "63.7",
+      "percent": "63.6",
       "group": "Base Game"
     },
     "Upgrade_Traits_B": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/e1a73bd3edd455a40663c8d512b4e870a318e7be.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": true,
-      "percent": "22.3",
+      "percent": "22.2",
       "group": "Base Game"
     },
     "Upgrade_Boss_Weapon_A": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/305b7f7534e6beed1e6a31803e6684b644782c2d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "27.0",
+      "percent": "26.9",
       "group": "Base Game"
     },
     "Upgrade_Boss_Weapon_B": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/e981cfe9e87ff881b60ade613fdd07a421a8482c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "50.7",
+      "percent": "50.6",
       "group": "Base Game"
     },
     "Upgrade_Standard_Weapon_A": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d5bb8b61fb9b426fd2a4048f6bca517452870e33.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "53.2",
+      "percent": "53.1",
       "group": "Base Game"
     },
     "Upgrade_Standard_Weapon_B": {
@@ -432,7 +432,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/3e77257f4c735b70e97eecfce93daf3a3250f199.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1282100/d31de1cf019f21c7fd349c82a8a2121e6bb7a966.jpg",
       "hidden": false,
-      "percent": "25.8",
+      "percent": "25.7",
       "group": "Base Game"
     },
     "Upgrade_Relic": {

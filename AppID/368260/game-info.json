@@ -1,7 +1,7 @@
 {
   "appid": "368260",
   "name": "Marvel's Midnight Suns",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/header.jpg?t=1797351565",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368260/d196b7c7f06339695d602b59f654893bddb11085/header.jpg?t=1797369142",
   "achievements": {
     "CODA_ACHIEVEMENT_001": {
       "name": "Lilith Returns",
@@ -468,8 +468,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/5a80cc21e31d35d7ffa3da7095d3c3dbd1f32334.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "19.1",
-      "group": "Base Game"
+      "percent": "39.8",
+      "group": "The Good, the Bad, and the Undead"
     },
     "CODA_DLC_ACHIEVEMENT_002": {
       "name": "Dr. Deadpool, MD, PhD, JD, RN, CPA",
@@ -477,8 +477,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/ae49d632bf5c4fdec5d0ef7cbf726b16ad840a57.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "16.8",
-      "group": "Base Game"
+      "percent": "35.0",
+      "group": "The Good, the Bad, and the Undead"
     },
     "CODA_DLC_ACHIEVEMENT_003": {
       "name": "That Special Feeling",
@@ -486,8 +486,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/e1477bfd5aa275d7df9a00575713fe22fda4b5b7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "7.1",
-      "group": "Base Game"
+      "percent": "14.8",
+      "group": "The Good, the Bad, and the Undead"
     },
     "CODA_DLC_ACHIEVEMENT_004": {
       "name": "Time to Make the Chimichangas!",
@@ -495,8 +495,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/eb1579c7503fe2c68d8ea0996c5a29e2df210246.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "6.1",
-      "group": "Base Game"
+      "percent": "12.7",
+      "group": "The Good, the Bad, and the Undead"
     },
     "CODA_DLC_ACHIEVEMENT_005": {
       "name": "Hemophobic",
@@ -504,8 +504,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/ddda5e2ada10065f3162c332c64d777d9d0a08d9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "25.1",
-      "group": "Base Game"
+      "percent": "52.3",
+      "group": "The Good, the Bad, and the Undead"
     },
     "CODA_DLC_ACHIEVEMENT_006": {
       "name": "Redemption",
@@ -513,8 +513,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/b81e5df97078546d7cc1800c28e54a04b034a00a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "13.9",
-      "group": "Base Game"
+      "percent": "29.2",
+      "group": "Redemption"
     },
     "CODA_DLC_ACHIEVEMENT_007": {
       "name": "Comeback King",
@@ -522,8 +522,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/4b34799de31d7a9aefcba5581205bf7f0acfd57e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "12.2",
-      "group": "Base Game"
+      "percent": "25.7",
+      "group": "Redemption"
     },
     "CODA_DLC_ACHIEVEMENT_008": {
       "name": "Lethal Protector",
@@ -531,8 +531,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/70f65dd714435a2f010b0f0f7cfa755838d50584.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "5.2",
-      "group": "Base Game"
+      "percent": "11.0",
+      "group": "Redemption"
     },
     "CODA_DLC_ACHIEVEMENT_009": {
       "name": "Never Been Satisfied",
@@ -540,8 +540,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/517b7857ee6dcfdb857200df3d9ad58601370d95.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "12.3",
-      "group": "Base Game"
+      "percent": "25.9",
+      "group": "Redemption"
     },
     "CODA_DLC_ACHIEVEMENT_010": {
       "name": "It's All Connected",
@@ -549,8 +549,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/3d6d565b1f6a3af0b6c675157ebdc8c3c7f7d6d9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "3.7",
-      "group": "Base Game"
+      "percent": "7.8",
+      "group": "Redemption"
     },
     "CODA_DLC_ACHIEVEMENT_011": {
       "name": "The Hunger",
@@ -558,8 +558,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/723e4d401f574535fdc3c9e5c1556479a0b087eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/ecb1167cdc3f20d6b4006ade1b66ad18788dbad7.jpg",
       "hidden": false,
-      "percent": "11.9",
-      "group": "Base Game"
+      "percent": "25.3",
+      "group": "The Hunger"
     },
     "CODA_DLC_ACHIEVEMENT_012": {
       "name": "Beyond Biochemistry",
@@ -567,8 +567,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/88181c6a695ca0893273a016ee8e2dcde6a7e13a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/ecb1167cdc3f20d6b4006ade1b66ad18788dbad7.jpg",
       "hidden": false,
-      "percent": "11.2",
-      "group": "Base Game"
+      "percent": "23.8",
+      "group": "The Hunger"
     },
     "CODA_DLC_ACHIEVEMENT_013": {
       "name": "Bond of Blood",
@@ -576,8 +576,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/c69e47968df3262576f7deced5540b17eafa1bea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/ecb1167cdc3f20d6b4006ade1b66ad18788dbad7.jpg",
       "hidden": false,
-      "percent": "4.9",
-      "group": "Base Game"
+      "percent": "10.4",
+      "group": "The Hunger"
     },
     "CODA_DLC_ACHIEVEMENT_014": {
       "name": "Living Vampire",
@@ -585,8 +585,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/a8d054d29f585a90cbbb0e459b45cbe6784769bc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/ecb1167cdc3f20d6b4006ade1b66ad18788dbad7.jpg",
       "hidden": false,
-      "percent": "11.8",
-      "group": "Base Game"
+      "percent": "24.9",
+      "group": "The Hunger"
     },
     "CODA_DLC_ACHIEVEMENT_015": {
       "name": "What's In This, Anyway?",
@@ -594,8 +594,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/13ebbe7fe77bc324c578016e583e4d32e5101674.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/ecb1167cdc3f20d6b4006ade1b66ad18788dbad7.jpg",
       "hidden": false,
-      "percent": "5.7",
-      "group": "Base Game"
+      "percent": "12.0",
+      "group": "The Hunger"
     },
     "CODA_DLC_ACHIEVEMENT_016": {
       "name": "Blood Storm",
@@ -603,8 +603,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/dbc232d4c796737caaea39d1e3ddcf6b909d3e35.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "9.9",
-      "group": "Base Game"
+      "percent": "21.1",
+      "group": "Blood Storm"
     },
     "CODA_DLC_ACHIEVEMENT_017": {
       "name": "Elemental Teachings",
@@ -612,8 +612,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/96ea5973a46053970eb2dc8e9fc68e0989fe028a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "11.3",
-      "group": "Base Game"
+      "percent": "23.9",
+      "group": "Blood Storm"
     },
     "CODA_DLC_ACHIEVEMENT_018": {
       "name": "Blessings of the Goddess",
@@ -621,8 +621,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/363b3751955cf4bc6db6fe8a36cbfcc3703e6c9e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "5.4",
-      "group": "Base Game"
+      "percent": "11.4",
+      "group": "Blood Storm"
     },
     "CODA_DLC_ACHIEVEMENT_019": {
       "name": "Patience, Young One",
@@ -630,8 +630,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/fbbb04ddc6a4ffeb415afbc4a7406d03e3ecc7ac.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "5.1",
-      "group": "Base Game"
+      "percent": "10.9",
+      "group": "Blood Storm"
     },
     "CODA_DLC_ACHIEVEMENT_020": {
       "name": "Shocking Development",
@@ -639,8 +639,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/ba85f88f9440683ca3a604d900424eca502fa6f5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "1.9",
-      "group": "Base Game"
+      "percent": "4.0",
+      "group": "Blood Storm"
     },
     "CODA_DLC_ACHIEVEMENT_021": {
       "name": "Dracula's Tomb",
@@ -648,8 +648,8 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/f29e40d66f2c091766161d41fa6ee22bc6dffe07.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/368260/aeffc2926db30068ab3e1c28578887ec885762a2.jpg",
       "hidden": false,
-      "percent": "8.6",
-      "group": "Base Game"
+      "percent": "18.2",
+      "group": "Blood Storm"
     }
   },
   "platform": null,
