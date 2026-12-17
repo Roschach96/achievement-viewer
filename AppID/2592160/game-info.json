@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2592160/dc4fe3abd36c8a0bf6ea460da405254f11bef956.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2592160/be595d8b7666b47b80685fd189f8e489e1f568cc.jpg",
       "hidden": true,
-      "percent": "32.0",
+      "percent": "32.1",
       "group": "Base Game"
     },
     "ACH_MENTOR_SUCCESS": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2592160/c11f83e91783b5a9b02c1ad29a09cd572d48e0be.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2592160/3b603e1dfd03869565072af80d2c2898c3286184.jpg",
       "hidden": true,
-      "percent": "10.3",
+      "percent": "10.4",
       "group": "Base Game"
     },
     "ACH_HIRED": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2592160/baac92b282c5fb90fecf5982cad29132a1afb830.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2592160/339bf3e483c7f95868cee5e075146df299dbe116.jpg",
       "hidden": false,
-      "percent": "52.1",
+      "percent": "52.2",
       "group": "Base Game"
     },
     "ACH_HEAL_TWICE": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2592160/82b2abbaf56bd1369e657db4eecff93e2cbd6f50.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2592160/706b01766984d59a2571b15090ce2d34b4254f6d.jpg",
       "hidden": false,
-      "percent": "33.7",
+      "percent": "33.8",
       "group": "Base Game"
     },
     "ACH_HERO_MAX": {
