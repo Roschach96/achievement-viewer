@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/8d94a8ffcb20fd11de547a6972bcef319fd93bf6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/19c4af0f9bb24b719a086cbd3b63961d8348bf2b.jpg",
       "hidden": false,
-      "percent": "67.1",
+      "percent": "67.0",
       "group": "General"
     },
     "ACH_FINISH_CAMPAIGN_MELEE_ONLY": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/bb9a6bbc403fd451045e679a2adf4a162f6c2446.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/b63ffc00c2b049188ee91ba9c3ff32c2159f7d04.jpg",
       "hidden": false,
-      "percent": "23.8",
+      "percent": "23.7",
       "group": "General"
     },
     "ACH_VS_LEAVE_SAFE_ROOM_DEFIB_TEAMMATE": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/4eb2b093ce1dd442da4a62c9a0659602fbfc0d1e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/4fc103dcb52ccc748b5bdea66924d1bf5c9e0705.jpg",
       "hidden": false,
-      "percent": "51.2",
+      "percent": "51.1",
       "group": "General"
     },
     "ACH_RES_SURVIVORS_WITH_DEFIB": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/457f8cdaaafff9820a12d8509882b9c7a0f24463.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/e31d5069b2f3a7a416e71e9a717831952cdfb48e.jpg",
       "hidden": false,
-      "percent": "41.3",
+      "percent": "41.2",
       "group": "General"
     },
     "ACH_SURVIVE_ROAD": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/02d01200d3f14ba7a1145366397ff124c1a45464.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/7dfc0811aae1efb9271fb9de7314b53dcf0064c7.jpg",
       "hidden": false,
-      "percent": "6.3",
+      "percent": "6.2",
       "group": "General"
     },
     "ACH_WITCH_TOWN_NO_WITCH_KILLS": {
@@ -477,7 +477,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/824c82c7b85d1ec69ef809043e0f21862b7ce44c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/02fbc8d22d2b34f696c2106dd4d104bf67e99ceb.jpg",
       "hidden": false,
-      "percent": "6.5",
+      "percent": "6.4",
       "group": "General"
     },
     "ACH_SCAVENGE_FALLEN_SURVIVOR": {
@@ -594,7 +594,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/3a547617190d665e8a5669f08a07c5ef8a9092dd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/b4d05a3011db6b1029fce2bd38d4f3a0c1489541.jpg",
       "hidden": false,
-      "percent": "15.6",
+      "percent": "15.5",
       "group": "General"
     },
     "ACH_VS_COMPLETE_DEAD_AIR": {
@@ -738,7 +738,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/7e1a8082ab418855460ff339c2638c368bbea5ec.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/0bb5086eab6aca60ef02324d369ed37477e3159a.jpg",
       "hidden": false,
-      "percent": "7.6",
+      "percent": "7.5",
       "group": "Infected"
     },
     "ACH_RESCUE_X_PLAYERS_TOGETHER": {
@@ -909,7 +909,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/81522571f3f42048be3e9985a05f7206f7d35e5e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/4f56a3e9550c8097c51fa3e55daa4628bbb79a2d.jpg",
       "hidden": false,
-      "percent": "70.1",
+      "percent": "70.2",
       "group": "General"
     }
   },

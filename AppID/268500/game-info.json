@@ -1,7 +1,7 @@
 {
   "appid": "268500",
   "name": "XCOM® 2",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg?t=1772813016",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268500/header.jpg?t=1797629754",
   "achievements": {
     "Achievement_0": {
       "name": "Earth Avenged",
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/48978afd5405eb79e08f718b61c2b2fb6add28eb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/faef04af3e74d4921798d9fbfbbda70d0099c6ae.jpg",
       "hidden": false,
-      "percent": "69.3",
+      "percent": "69.2",
       "group": "Base Game"
     },
     "Achievement_22": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/6e8afa235c906ec18d74107ff7b748e680fff322.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/faef04af3e74d4921798d9fbfbbda70d0099c6ae.jpg",
       "hidden": false,
-      "percent": "47.6",
+      "percent": "47.5",
       "group": "Base Game"
     },
     "Achievement_30": {
@@ -594,7 +594,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/5591ad29a0a8f84123b3d284b73c143c33c51c17.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/faef04af3e74d4921798d9fbfbbda70d0099c6ae.jpg",
       "hidden": false,
-      "percent": "18.1",
+      "percent": "18.2",
       "group": "Base Game"
     },
     "Achievement_67": {
@@ -630,7 +630,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/d0237787bc32324dd0fa378bf282cf03ea120e6c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/faef04af3e74d4921798d9fbfbbda70d0099c6ae.jpg",
       "hidden": false,
-      "percent": "26.2",
+      "percent": "26.3",
       "group": "Base Game"
     },
     "Achievement_71": {
@@ -639,7 +639,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/354510ee4aa6731fcba5318b9038c49f11ec510e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/faef04af3e74d4921798d9fbfbbda70d0099c6ae.jpg",
       "hidden": false,
-      "percent": "35.1",
+      "percent": "35.2",
       "group": "Base Game"
     },
     "Achievement_72": {
@@ -747,7 +747,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/8ad49991ff6f76cae989d0ff5e54d8c872a52bce.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/268500/7df861f640469a97e65555b68a8eb25104ed3b54.jpg",
       "hidden": false,
-      "percent": "1.6",
+      "percent": "1.7",
       "group": "Base Game"
     },
     "Achievement_84": {
