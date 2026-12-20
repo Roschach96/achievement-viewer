@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/10b0c0ee3b55755557f3f84b5f5185356cf70619.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/0fb5036eac5005b9271fea6fab030dd6a572fb75.jpg",
       "hidden": false,
-      "percent": "48.1",
+      "percent": "48.0",
       "group": "Base Game"
     },
     "ACH_Defeat_LordAuberon": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/cc000e68823fefec0d3a5d37d2be169755cddba4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/99e0f5ffea4d352194cfa35a7f6cb32bd482b425.jpg",
       "hidden": true,
-      "percent": "35.2",
+      "percent": "35.1",
       "group": "Base Game"
     },
     "ACH_Defeat_Sleepwalker": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/0ab8ff15840aac8a9ba8be4fb875fcb103a9d6f8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/3e6f86547637b00fe681e5ebc4dde084b999f70b.jpg",
       "hidden": true,
-      "percent": "32.4",
+      "percent": "32.3",
       "group": "Base Game"
     },
     "ACH_Defeat_KingPriest": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/5b3aca81669651cf6eebb8875bd8198057c120bd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/80fb5b3b474e007e36254209033717e11113730b.jpg",
       "hidden": false,
-      "percent": "78.1",
+      "percent": "78.0",
       "group": "Base Game"
     },
     "ACH_Kill1K": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/984f10f8fe1260d20c7a81426d018e352b9ae3a3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/81c105f0ad0c020862346e4d00f7ee5991a56bff.jpg",
       "hidden": false,
-      "percent": "41.3",
+      "percent": "41.2",
       "group": "Base Game"
     },
     "ACH_Level10": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/15693185c31c16da19b6456e074d1126174fb689.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/2594d08fd291145b951a39ac8703ba43963052cb.jpg",
       "hidden": false,
-      "percent": "72.0",
+      "percent": "71.9",
       "group": "Base Game"
     },
     "ACH_Level25": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/d945c29ccf6a26d24ae30d82ba8586764907a9cb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/028e7bfd84b2dbb8a871a00d51ab948050674bbf.jpg",
       "hidden": false,
-      "percent": "56.7",
+      "percent": "56.6",
       "group": "Base Game"
     },
     "ACH_EnchantWeapon": {
@@ -387,7 +387,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/2bc641bcaaa22bc576e69b3a2c3f545cc8d08039.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/52516873f3567ee0f4a98a96e7c0d957e2dee5e6.jpg",
       "hidden": false,
-      "percent": "6.2",
+      "percent": "6.1",
       "group": "Base Game"
     },
     "ACH_EnchantArmor50": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/8056f4024c5714a99aa625b004a4d288fbcd4288.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/e688e5e93bc682d353a4140f9b8dd08a6af7e989.jpg",
       "hidden": false,
-      "percent": "42.2",
+      "percent": "42.1",
       "group": "Base Game"
     },
     "ACH_Parry": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/69b50866b7aa1ed2310c14a0b18deaae6dcd572d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/0cf4c597d48d8e45b0485ac866879cef175773f6.jpg",
       "hidden": false,
-      "percent": "28.1",
+      "percent": "28.0",
       "group": "Base Game"
     },
     "ACH_LearnAstral": {
@@ -468,7 +468,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/fcf302aa99140b08bbdfc7da89b65c3f29cfaef1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/263393ad00a61b5b3716f450021913130499579d.jpg",
       "hidden": false,
-      "percent": "12.3",
+      "percent": "12.2",
       "group": "Base Game"
     },
     "ACH_LearnWyld": {
@@ -486,7 +486,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/385e67b4765e6ba8541815f2ee657679d4560d63.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/7f70c20debf2bb73d0fa6e5880b0bc8166da4b6b.jpg",
       "hidden": false,
-      "percent": "23.6",
+      "percent": "23.5",
       "group": "Base Game"
     },
     "ACH_LearnChaos": {
@@ -531,7 +531,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/dba8b88d5e6793f0ec404a9f7d56312264cafa10.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/55f5748a1b82c49da63a563bc324123da2c69f8c.jpg",
       "hidden": false,
-      "percent": "78.1",
+      "percent": "78.0",
       "group": "Base Game"
     },
     "ACH_ChestOpenGold": {
@@ -675,7 +675,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/e2308a9b38afcc24c20fbef9639b68087e3c5489.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/53d24246a5b6e1eacd34ac2fdcf8e221c59fdb3d.jpg",
       "hidden": true,
-      "percent": "20.3",
+      "percent": "20.2",
       "group": "Base Game"
     },
     "ACH_CatPerson": {
@@ -720,7 +720,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/beca4da76955cebe2c08dd4bc9e06fd5b8267172.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/8a1a86e21d74cddad861d9ca82a7c141d662e530.jpg",
       "hidden": false,
-      "percent": "25.6",
+      "percent": "25.5",
       "group": "Base Game"
     },
     "ACH_AllWeapons": {
@@ -747,7 +747,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/af08465e9c919e2fb2fcfce7547013bd4a45000c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1721060/a3a41fb2c8abd1b4c2e63c177ee819ef26d50f42.jpg",
       "hidden": false,
-      "percent": "4.9",
+      "percent": "4.8",
       "group": "Base Game"
     },
     "ACH_Defeat_Demons": {
