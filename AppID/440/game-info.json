@@ -378,7 +378,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_medic_heal_large.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_medic_heal_large_bw.jpg",
       "hidden": false,
-      "percent": "8.0",
+      "percent": "7.9",
       "group": "Medic"
     },
     "TF_MEDIC_HEAL_HUGE": {
@@ -639,7 +639,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/59d977181e71ace315915b2f7c1d35e146b0b1a4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/c13f90d6337a3a3f0066916e94185dcbf75677ee.jpg",
       "hidden": false,
-      "percent": "8.0",
+      "percent": "7.9",
       "group": "Pyro"
     },
     "TF_PYRO_KILL_UNDERWATER": {
@@ -819,7 +819,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/768627663a53790b51f39b4defd1447870071e1e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/ec6f89035a26a2799163c9f99c6198633790591e.jpg",
       "hidden": false,
-      "percent": "25.6",
+      "percent": "25.5",
       "group": "Pyro"
     },
     "TF_PYRO_ACHIEVE_PROGRESS1": {
@@ -1062,7 +1062,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/55825c6530d0047c4298defdf0482ae2b13065e0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/354f14a8e7368be6e5a014d53a2b88a0b19f46a0.jpg",
       "hidden": false,
-      "percent": "12.5",
+      "percent": "12.4",
       "group": "Heavy"
     },
     "TF_HEAVY_KILL_CRIT_PUNCH": {
@@ -1179,7 +1179,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/e3955faaf2f7f140f24718af5ab6b3b256265c7f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/cf97220635537efcc9b59e7394a03cb4cb8dca9c.jpg",
       "hidden": false,
-      "percent": "7.4",
+      "percent": "7.3",
       "group": "Heavy"
     },
     "TF_HEAVY_KILL_HEAVIES_GLOVES": {
@@ -1602,7 +1602,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/e4fea1540ef10d5d4d22f96174ef6b40feaa2506.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/02f3042d0d29116050bc630e51583704d68b6d84.jpg",
       "hidden": false,
-      "percent": "17.1",
+      "percent": "17.0",
       "group": "Sniper"
     },
     "TF_SNIPER_KILL_INVIS_SPY": {
@@ -1620,7 +1620,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/1023855c3f0a8c4ff5caf09361f9c7b944046768.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/7be50a6e7c96737b1a719153f73cd018858a49af.jpg",
       "hidden": false,
-      "percent": "26.0",
+      "percent": "25.9",
       "group": "Sniper"
     },
     "TF_SNIPER_FREEZECAM_WAVE": {
@@ -1854,7 +1854,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/9698a6d32cc5deb6f8b92c272c61957f52e40fed.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/58321326ca99feb93923104622c8315d80286fa6.jpg",
       "hidden": false,
-      "percent": "12.3",
+      "percent": "12.2",
       "group": "Spy"
     },
     "TF_SPY_FREEZECAM_FLICK": {
@@ -2106,7 +2106,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/d49d61a23e228b46ded9f8a9c51633f2336fd523.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/1ede3bd30851691e45eb4b74f48046be077a8283.jpg",
       "hidden": false,
-      "percent": "17.0",
+      "percent": "16.9",
       "group": "Spy"
     },
     "TF_SPY_AMBASSADOR_GRIND": {
@@ -2115,7 +2115,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/3771f717d3f44d15139b0e089b3be3679de3f00f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/2a4bed59e8824585d44c14f7ce4139d7b4eaac31.jpg",
       "hidden": false,
-      "percent": "9.0",
+      "percent": "8.9",
       "group": "Spy"
     },
     "TF_SPY_AMBASSADOR_SNIPER_GRIND": {
@@ -2844,7 +2844,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/876e434ddaa60410295223b65f54cfa5f97f3cfa.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/bc2d414b1e427aa0afdfab59014e62a6bc079031.jpg",
       "hidden": false,
-      "percent": "12.4",
+      "percent": "12.3",
       "group": "Demoman"
     },
     "TF_DEMOMAN_AIR_BURST_KILLS": {
@@ -2916,7 +2916,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/85f5e7474ceeb76899446570eb259a73e1fe68be.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/7425a70072d0cbce596689d494d41efbb00fbf3e.jpg",
       "hidden": false,
-      "percent": "9.9",
+      "percent": "9.8",
       "group": "Demoman"
     },
     "TF_DEMOMAN_KILLXSAPPINGSPIES": {
@@ -3132,7 +3132,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/eb3e6e679acffabc00006ce33d755e6c2c4d4440.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/d397c5ff28f9598865f4759022a7eb59e5e89132.jpg",
       "hidden": false,
-      "percent": "8.8",
+      "percent": "8.7",
       "group": "Engineer"
     },
     "TF_ENGINEER_KILL_FLAG_CARRIERS": {
@@ -3465,7 +3465,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/c30f23dd8eb2e3b438d6dc9329b028d893adce12.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/8b1fb30be7b7bfe5992ccabf2180e9abe7fe80af.jpg",
       "hidden": false,
-      "percent": "9.7",
+      "percent": "9.6",
       "group": "Foundry"
     },
     "TF_MAPS_FOUNDRY_WIN_ROUNDS": {
@@ -3717,7 +3717,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_mvm_earn_money_bonus.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_mvm_earn_money_bonus_bw.jpg",
       "hidden": false,
-      "percent": "16.5",
+      "percent": "16.4",
       "group": "Mann vs. Machine"
     },
     "TF_MVM_ADVANCED_EARN_ALL_BONUSES": {
