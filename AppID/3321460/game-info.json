@@ -1,7 +1,7 @@
 {
   "appid": "3321460",
   "name": "Crimson Desert Enhanced",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1795743151",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1797929664",
   "achievements": {
     "NoviceAdventurer": {
       "name": "Novice Adventurer",
@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3321460/2df91d42db90145457a0561585d88108054d66f7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3321460/93d03a8d684ee0a2aa55cae660b209da11418a78.jpg",
       "hidden": false,
-      "percent": "58.3",
+      "percent": "58.4",
       "group": "Base Game"
     },
     "MazeHunter": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3321460/69affa1164fe87c2b391b5ccf54e92ad6b09d5d7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3321460/16bfb51317e195c8e7cf349b4e20588b2bf3194b.jpg",
       "hidden": false,
-      "percent": "1.1",
+      "percent": "1.0",
       "group": "Base Game"
     },
     "SiegeMaster": {

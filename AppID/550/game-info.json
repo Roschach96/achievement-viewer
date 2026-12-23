@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/8a1dbb0d78c8e288ed5ce990a20454073d01ba9b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/d00f26828f010c50d2659f83acc2d07db37f716b.jpg",
       "hidden": false,
-      "percent": "15.8",
+      "percent": "15.7",
       "group": "General"
     },
     "ACH_MELEE_A_CHARGER": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/dc576a47102bad1825bdc24962106f59dc6c9bbc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/b34eabc52f4f7838bc278ea589d35769cb9076e7.jpg",
       "hidden": false,
-      "percent": "22.8",
+      "percent": "22.7",
       "group": "General"
     },
     "ACH_DEPLOY_AMMO_UPGRADE": {
@@ -441,7 +441,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/e4a91f752fbfd12dd7cd11c2f23b4e2fb180136e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/ef81c1dc25148d8269a078277dced1918195b40a.jpg",
       "hidden": false,
-      "percent": "1.8",
+      "percent": "1.7",
       "group": "General"
     },
     "ACH_STASH_WHACKER": {
@@ -450,7 +450,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/2ccd114beb1d85e727150fc02399818324ebb39b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/b8c5628cf9dedf46322b725712495062a1c49902.jpg",
       "hidden": false,
-      "percent": "5.0",
+      "percent": "4.9",
       "group": "General"
     },
     "ACH_SURVIVE_THE_PASSING": {
@@ -567,7 +567,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/e847360a1100eee33aeddbeca047361210c13677.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/5412a8db6f4d558e340f2e14ae6a246192b88587.jpg",
       "hidden": false,
-      "percent": "6.0",
+      "percent": "5.9",
       "group": "General"
     },
     "ACH_RUN_ALL_GENERATORS": {
@@ -909,7 +909,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/81522571f3f42048be3e9985a05f7206f7d35e5e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/550/4f56a3e9550c8097c51fa3e55daa4628bbb79a2d.jpg",
       "hidden": false,
-      "percent": "70.2",
+      "percent": "70.3",
       "group": "General"
     }
   },
