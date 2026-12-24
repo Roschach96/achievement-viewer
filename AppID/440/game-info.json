@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_kill_nemesis.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_kill_nemesis_bw.jpg",
       "hidden": false,
-      "percent": "27.7",
+      "percent": "27.6",
       "group": "Base Game"
     },
     "TF_GET_CONSECUTIVEKILLS_NODEATHS": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_medic_counter_charge.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_medic_counter_charge_bw.jpg",
       "hidden": false,
-      "percent": "15.6",
+      "percent": "15.5",
       "group": "Medic"
     },
     "TF_MEDIC_SWITCH_TO_MEDIC": {
@@ -2232,7 +2232,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/addebf7f0b18dd74a1625d173f73d49cba8d31a3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/33a3da576e0f1e08ca72fa07a21f4af32a56fe99.jpg",
       "hidden": false,
-      "percent": "11.9",
+      "percent": "11.8",
       "group": "Halloween"
     },
     "TF_HALLOWEEN_PUMPKIN_KILL": {
@@ -2745,7 +2745,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/4e4fa02e569361d49cf20dc25a5d07b41399639e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/b5bd880b6120319da75bcc593ce6a75c9b49d281.jpg",
       "hidden": false,
-      "percent": "15.1",
+      "percent": "15.0",
       "group": "Demoman"
     },
     "TF_DEMOMAN_ACHIEVE_PROGRESS2": {
@@ -3393,7 +3393,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/eb02913c87069f90b7ad29479fedf5c2e12cfc2a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/dd7064afd2d6a4f7d88c44f277f44da4c372338f.jpg",
       "hidden": false,
-      "percent": "5.9",
+      "percent": "5.8",
       "group": "Replay"
     },
     "TF_REPLAY_EDIT_TIME": {
@@ -3852,7 +3852,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_mvm_use_uber_bottle.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_mvm_use_uber_bottle_bw.jpg",
       "hidden": false,
-      "percent": "7.7",
+      "percent": "7.6",
       "group": "Mann vs. Machine"
     },
     "TF_MVM_USE_BUILD_BOTTLE": {
@@ -4014,7 +4014,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_mvm_engineer_escape_sentry_buster.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_mvm_engineer_escape_sentry_buster_bw.jpg",
       "hidden": false,
-      "percent": "10.3",
+      "percent": "10.2",
       "group": "Mann vs. Machine"
     },
     "TF_HALLOWEEN_MERASMUS_COLLECT_LOOT": {
