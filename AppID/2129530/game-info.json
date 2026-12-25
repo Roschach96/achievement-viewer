@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/4f039dc5907bc828a250e77694251db9c523e566.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/1154afc0c2f42bd234b525d82ad18c8c3c5f28f3.jpg",
       "hidden": true,
-      "percent": "26.4",
+      "percent": "26.3",
       "group": "Base Game"
     },
     "ReachVillage": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/61c66cd271c64b37f14c374d0feb42979fb1f8ba.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/a04eb1acfb339917492cf82a43d4e3c9a57ac24c.jpg",
       "hidden": false,
-      "percent": "2.1",
+      "percent": "2.0",
       "group": "Base Game"
     },
     "AllMasks": {
@@ -378,7 +378,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/7162d1437e422a06d152723e055d8867a7052e64.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/a4894f0215be5683aa14113cec3a5e4db41ebb88.jpg",
       "hidden": false,
-      "percent": "61.4",
+      "percent": "61.3",
       "group": "Red Flags"
     },
     "DLC2SecretCode": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/79e957b9924ac4b4b434a34addfc1035b1b12982.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/e19680adb48473a0dc33ddb8324eb51ac21cc04e.jpg",
       "hidden": false,
-      "percent": "8.4",
+      "percent": "8.5",
       "group": "Red Flags"
     },
     "DLC2SneakyMimics": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/01e6051d99fecb85f9abfb9bd5c99153ab9332a4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/8c31934c806ab8698926a078c76522f9375abee0.jpg",
       "hidden": false,
-      "percent": "25.3",
+      "percent": "25.1",
       "group": "Red Flags"
     },
     "DLC2FleshyGrowths": {
@@ -432,7 +432,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/80e8383b578b3e8207b70f3936d5ad346015c597.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/3c87ef1badef7e9673b72899e996d7f1e293fe82.jpg",
       "hidden": true,
-      "percent": "63.1",
+      "percent": "62.9",
       "group": "Red Flags"
     },
     "DLC2SecurityFight": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/8eec2968ddfd4d09d4bac59665031c6c7501f658.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2129530/4a4411ce0c9f2201369b541595e20746ad2c58f5.jpg",
       "hidden": true,
-      "percent": "35.8",
+      "percent": "35.6",
       "group": "Red Flags"
     }
   },
