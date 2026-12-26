@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/387290/12d75b0cd583aefe3b478b02f0acc1c52f7e0cad.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/387290/6c0519550af73de408a1ac8dbbe039ceec4b6e6c.jpg",
       "hidden": false,
-      "percent": "58.1",
+      "percent": "58.2",
       "group": "Base Game"
     },
     "retrieveWaterVein": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/387290/6bf20b02f75aeca25475348d8a1225bdb9ea4df9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/387290/24ace0a54157a7e139de6eb4b9e6a779af322f8d.jpg",
       "hidden": false,
-      "percent": "34.3",
+      "percent": "34.4",
       "group": "Base Game"
     },
     "completeGame": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/387290/097a8559bc010fe3791098d09f724048ebdcee6d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/387290/786108f835cac477dcaddef0240ab9c446edc52c.jpg",
       "hidden": false,
-      "percent": "27.6",
+      "percent": "27.7",
       "group": "Base Game"
     },
     "openShortcutsWithChargeFlame": {
@@ -468,7 +468,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/387290/b183ff698528ed7282cb8d62421e51fba3cad7a1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/387290/065db5ac2f4346e294548a78f3e48e8f08a3974f.jpg",
       "hidden": false,
-      "percent": "25.8",
+      "percent": "25.9",
       "group": "Base Game"
     },
     "chargeDashFiveTimes": {
