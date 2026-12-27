@@ -1,0 +1,176 @@
+{
+  "Boss_HugginMolly": {
+    "earned": true,
+    "earned_time": 1798412042
+  },
+  "Boss_HugginMollyNoDamage": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Boss_Rougarou": {
+    "earned": true,
+    "earned_time": 1798406088
+  },
+  "Boss_RougarouNoDamage": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Boss_TwoToedTom": {
+    "earned": true,
+    "earned_time": 1798374294
+  },
+  "Boss_TwoToedTomNoDamage": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Combat_ChargedAttack": {
+    "earned": true,
+    "earned_time": 1798368588,
+    "max_progress": 20,
+    "progress": 19
+  },
+  "Combat_JumpAttack": {
+    "earned": true,
+    "earned_time": 1798376348,
+    "max_progress": 10,
+    "progress": 9
+  },
+  "Combat_LarvaExplosion": {
+    "earned": true,
+    "earned_time": 1798376060,
+    "max_progress": 10,
+    "progress": 9
+  },
+  "Combat_LowHealthPerfectDodge": {
+    "earned": true,
+    "earned_time": 1798373313,
+    "max_progress": 5,
+    "progress": 4
+  },
+  "Combat_NoMelee": {
+    "earned": true,
+    "earned_time": 1798371772,
+    "max_progress": 20,
+    "progress": 19
+  },
+  "Combat_PerfectDodge": {
+    "earned": true,
+    "earned_time": 1798357037,
+    "max_progress": 10,
+    "progress": 9
+  },
+  "Combat_UltimateMultiKill": {
+    "earned": true,
+    "earned_time": 1798377332,
+    "max_progress": 5,
+    "progress": 4
+  },
+  "Combat_UnravelHaint": {
+    "earned": true,
+    "earned_time": 1798356775
+  },
+  "Exploration_FloofAll": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Exploration_HealthFilamentAll": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Exploration_HealthFilamentOne": {
+    "earned": true,
+    "earned_time": 1798359657
+  },
+  "Exploration_ReadableAll": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Exploration_TinFlipAll": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Exploration_TinFlipOne": {
+    "earned": true,
+    "earned_time": 1798358546
+  },
+  "Story_Chapter1": {
+    "earned": true,
+    "earned_time": 1798317922
+  },
+  "Story_Chapter10": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Story_Chapter11": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Story_Chapter12": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Story_Chapter13": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Story_Chapter2": {
+    "earned": true,
+    "earned_time": 1798359184
+  },
+  "Story_Chapter3": {
+    "earned": true,
+    "earned_time": 1798364254
+  },
+  "Story_Chapter4": {
+    "earned": true,
+    "earned_time": 1798365806
+  },
+  "Story_Chapter5": {
+    "earned": true,
+    "earned_time": 1798374852
+  },
+  "Story_Chapter6": {
+    "earned": true,
+    "earned_time": 1798379187
+  },
+  "Story_Chapter7": {
+    "earned": true,
+    "earned_time": 1798406373
+  },
+  "Story_Chapter8": {
+    "earned": true,
+    "earned_time": 1798407357
+  },
+  "Story_Chapter9": {
+    "earned": true,
+    "earned_time": 1798412467
+  },
+  "Story_FullGame": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Upgrade_CroutonTree": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Upgrade_First": {
+    "earned": true,
+    "earned_time": 1798357499
+  },
+  "Upgrade_GeneralTree": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Upgrade_PullTree": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Upgrade_PushTree": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Upgrade_WeaveTree": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
