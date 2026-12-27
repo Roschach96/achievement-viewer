@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/6df3a0c65274c19a90b6401c6bbe65b304be8eb9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/bad2747db3f94270fbd5302fbc9eec7cad3ba79f.jpg",
       "hidden": true,
-      "percent": "76.5",
+      "percent": "76.4",
       "group": "Base Game"
     },
     "ACT2_COMPLETED": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/c698121eb6ed9d10f47553a11f4810a2359df759.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/982d7193a19ff8259eda4850a04ca9d761fd9345.jpg",
       "hidden": false,
-      "percent": "58.1",
+      "percent": "58.0",
       "group": "Base Game"
     },
     "DEFUSE_BOMB": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/b9266041c15499a317828d64483000f118b96f24.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/42fba3caebfc20aca1e7269f5bf60289ff24a7f5.jpg",
       "hidden": false,
-      "percent": "59.3",
+      "percent": "59.2",
       "group": "Base Game"
     },
     "FIELDS_PORTAL": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/95b07a1fc03b6a7264746a00087c0a9ff128719d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/e164384feae9ac1a26a5ef6a6ad7420b0045efb6.jpg",
       "hidden": false,
-      "percent": "45.4",
+      "percent": "45.3",
       "group": "Base Game"
     },
     "FINISH_GAME": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/785c2b333809427af6de20da243ec361d9f572d6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/7824af0ff5c71d7911736b1db5e5d50e589c4335.jpg",
       "hidden": false,
-      "percent": "19.7",
+      "percent": "19.6",
       "group": "Base Game"
     },
     "GADGET_UNLOCK_BRONZE": {
@@ -468,7 +468,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/d85bfcbf08f304e3a9a9a29c5b61fe7456b4b4b5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/7e08def21a2f3b15b431cbb91efd86d630877780.jpg",
       "hidden": false,
-      "percent": "39.5",
+      "percent": "39.4",
       "group": "Base Game"
     },
     "LOOT_BUDDYBOT": {
