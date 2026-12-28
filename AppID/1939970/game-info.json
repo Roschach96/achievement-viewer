@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/fbbdb3332fd789c37f37759cf0a4f454b124cee0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/ee89c0730e4efbf5d847dfa524eda07a908c494e.jpg",
       "hidden": true,
-      "percent": "48.6",
+      "percent": "48.7",
       "group": "Base Game"
     },
     "Level_DASynchro": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/77136b303143bfab8e1b6a7536a0ee6c2b127723.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/3c08f1928e728f0bf86c35ac9ec00381532decfd.jpg",
       "hidden": true,
-      "percent": "41.4",
+      "percent": "41.5",
       "group": "Base Game"
     },
     "Level_LibertySlums": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/a467270fdca2285329ab816de9f983524f0dc52b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/817ba81477e018123d02f34e00fb74cab97dedf1.jpg",
       "hidden": true,
-      "percent": "38.9",
+      "percent": "39.0",
       "group": "Base Game"
     },
     "Level_Train": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/28e8fa8ee462df1be5c676ae4fa557b7deed2f04.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/6241eecfd3f9568e3e658a41463d2673ff0eee5b.jpg",
       "hidden": true,
-      "percent": "36.5",
+      "percent": "36.6",
       "group": "Base Game"
     },
     "Ending_Anguish": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/26043225f88b3ea735523e3a7f0577d9351fbbbf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/534416e2de26e19dbfa3f5ef3218027480eb0c44.jpg",
       "hidden": true,
-      "percent": "12.8",
+      "percent": "12.9",
       "group": "Base Game"
     },
     "Epilogue_OneMissedCall": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/44878e12fdc075001a6029efb7dd128a06f4b266.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/defe0ef949f1af4de0c1dad76025ea34f647844b.jpg",
       "hidden": false,
-      "percent": "41.5",
+      "percent": "41.6",
       "group": "Base Game"
     },
     "SmallTalk_OldFashioned": {

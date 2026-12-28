@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/52e6f049b1a023fa8409c255e9a9e0bcdeca8a05.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/901a76b698c439c83ed9e96f1f75fa072d3c5997.jpg",
       "hidden": true,
-      "percent": "91.0",
+      "percent": "90.9",
       "group": "Base Game"
     },
     "Story_Chapter2": {
@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/1f75468ade198dce0104c43db107e72585433640.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/901a76b698c439c83ed9e96f1f75fa072d3c5997.jpg",
       "hidden": true,
-      "percent": "67.4",
+      "percent": "67.3",
       "group": "Base Game"
     },
     "Story_Chapter4": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/a8eac4f4e44d8a2b40adc4e19ca69e006788e8bb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/901a76b698c439c83ed9e96f1f75fa072d3c5997.jpg",
       "hidden": false,
-      "percent": "85.6",
+      "percent": "85.5",
       "group": "Base Game"
     },
     "Upgrade_GeneralTree": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/54a6548fef27370b3c87857bbc7ca193f229d7c5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/901a76b698c439c83ed9e96f1f75fa072d3c5997.jpg",
       "hidden": false,
-      "percent": "36.2",
+      "percent": "36.1",
       "group": "Base Game"
     },
     "Combat_LarvaExplosion": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/951b58f819c4eb7c78154f99d3117266dda689c8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/901a76b698c439c83ed9e96f1f75fa072d3c5997.jpg",
       "hidden": true,
-      "percent": "54.0",
+      "percent": "53.9",
       "group": "Base Game"
     },
     "Boss_Rougarou": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/0d7179271681d14fa53eeb11567828fda0646b2d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1934570/901a76b698c439c83ed9e96f1f75fa072d3c5997.jpg",
       "hidden": false,
-      "percent": "77.5",
+      "percent": "77.4",
       "group": "Base Game"
     },
     "Exploration_TinFlipAll": {
