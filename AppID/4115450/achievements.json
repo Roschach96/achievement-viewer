@@ -64,8 +64,8 @@
     "earned_time": 1795298756
   },
   "ACH_017": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798464977
   },
   "ACH_018": {
     "earned": false,
@@ -173,19 +173,19 @@
     "earned": false,
     "earned_time": 0,
     "max_progress": 10,
-    "progress": 0
+    "progress": 1
   },
   "ACH_044": {
     "earned": false,
     "earned_time": 0,
     "max_progress": 10,
-    "progress": 0
+    "progress": 2
   },
   "ACH_045": {
     "earned": false,
     "earned_time": 0,
     "max_progress": 10,
-    "progress": 0
+    "progress": 1
   },
   "ACH_046": {
     "earned": false,
@@ -214,8 +214,8 @@
     "earned_time": 1795263570
   },
   "ACH_052": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798466945
   },
   "ACH_053": {
     "earned": false,
