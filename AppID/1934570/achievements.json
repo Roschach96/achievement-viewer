@@ -74,8 +74,8 @@
     "earned_time": 0
   },
   "Exploration_HealthFilamentAll": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798453424
   },
   "Exploration_HealthFilamentOne": {
     "earned": true,
@@ -98,20 +98,20 @@
     "earned_time": 1798317922
   },
   "Story_Chapter10": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798449630
   },
   "Story_Chapter11": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798452616
   },
   "Story_Chapter12": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798454912
   },
   "Story_Chapter13": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798457027
   },
   "Story_Chapter2": {
     "earned": true,
@@ -146,8 +146,8 @@
     "earned_time": 1798412467
   },
   "Story_FullGame": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798457514
   },
   "Upgrade_CroutonTree": {
     "earned": false,
@@ -158,19 +158,19 @@
     "earned_time": 1798357499
   },
   "Upgrade_GeneralTree": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798447965
   },
   "Upgrade_PullTree": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798453281
   },
   "Upgrade_PushTree": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798449475
   },
   "Upgrade_WeaveTree": {
-    "earned": false,
-    "earned_time": 0
+    "earned": true,
+    "earned_time": 1798449370
   }
 }
