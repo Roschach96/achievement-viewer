@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/c4042e35f9064b49868fc95f23c43116fb4a5a27.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/56ad72c0532ca9dcc82547437c03bb6f9a94ce0c.jpg",
       "hidden": false,
-      "percent": "75.4",
+      "percent": "75.5",
       "group": "Base Game"
     },
     "TLOTF_ACHIEVEMENT_003": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/b03b67ca3771eab94530a1a69201f60e038e528e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/56ad72c0532ca9dcc82547437c03bb6f9a94ce0c.jpg",
       "hidden": false,
-      "percent": "63.2",
+      "percent": "63.3",
       "group": "Base Game"
     },
     "TLOTF_ACHIEVEMENT_023": {
@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/018572f7a4f3b0fb898946cc6eb40538777341f5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/56ad72c0532ca9dcc82547437c03bb6f9a94ce0c.jpg",
       "hidden": true,
-      "percent": "60.0",
+      "percent": "60.1",
       "group": "Base Game"
     },
     "TLOTF_ACHIEVEMENT_029": {
@@ -468,7 +468,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/426910d9c358173da29946b9e98504eae6929991.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/56ad72c0532ca9dcc82547437c03bb6f9a94ce0c.jpg",
       "hidden": true,
-      "percent": "4.6",
+      "percent": "4.5",
       "group": "Base Game"
     },
     "TLOTF_ACHIEVEMENT_053": {
@@ -495,7 +495,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/9a8d52fca772e5e635f1f8d70d1efbcc49e5d797.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/56ad72c0532ca9dcc82547437c03bb6f9a94ce0c.jpg",
       "hidden": true,
-      "percent": "9.0",
+      "percent": "8.9",
       "group": "Base Game"
     },
     "TLOTF_ACHIEVEMENT_056": {
@@ -504,7 +504,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/6636fc00882766981d44df95bfafd8b8ae781505.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/56ad72c0532ca9dcc82547437c03bb6f9a94ce0c.jpg",
       "hidden": false,
-      "percent": "32.2",
+      "percent": "32.1",
       "group": "Base Game"
     },
     "TLOTF_ACHIEVEMENT_057": {
@@ -648,7 +648,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/3c59b817e4fd4db9e25f02a05f4b1e82cb07dd9e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/89ea2eb49f6e4b8dc0982616bb8d1017ce1975e0.jpg",
       "hidden": false,
-      "percent": "19.3",
+      "percent": "19.4",
       "group": "Base Game"
     },
     "TLOTF_ACHIEVEMENT_083": {
@@ -684,7 +684,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/b210e25a01ad463e5bba93e0f600e39f60a5b8bd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/89ea2eb49f6e4b8dc0982616bb8d1017ce1975e0.jpg",
       "hidden": true,
-      "percent": "0.8",
+      "percent": "0.9",
       "group": "Base Game"
     },
     "TLOTF_ACHIEVEMENT_087": {
@@ -693,7 +693,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/595af11205557b621f3daf5c1041c6f52d84f30c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1501750/89ea2eb49f6e4b8dc0982616bb8d1017ce1975e0.jpg",
       "hidden": true,
-      "percent": "2.6",
+      "percent": "2.7",
       "group": "Base Game"
     }
   },
