@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_medic_switch_to_medic.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_medic_switch_to_medic_bw.jpg",
       "hidden": false,
-      "percent": "18.5",
+      "percent": "18.6",
       "group": "Medic"
     },
     "TF_MEDIC_SAVE_TEAMMATE": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_win_gravelpit_noenemycaps.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_win_gravelpit_noenemycaps_bw.jpg",
       "hidden": false,
-      "percent": "10.3",
+      "percent": "10.4",
       "group": "Base Game"
     },
     "TF_MEDIC_EXTINGUISH_TEAMMATES": {
@@ -882,7 +882,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/0657e8cd2acac9f8001bf6f721f7f9b23cc7dc1b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/c982e0891f5bf5bdfb01be55972fdbe25e1cbd61.jpg",
       "hidden": false,
-      "percent": "39.7",
+      "percent": "39.8",
       "group": "Heavy"
     },
     "TF_HEAVY_DEFEND_MEDIC": {
@@ -1026,7 +1026,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/7b026968cf4bc5f41b13555dba6d380843346c0d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/0b397d465f83cf17c6f67ace66a504e82a946cfb.jpg",
       "hidden": false,
-      "percent": "17.8",
+      "percent": "17.9",
       "group": "Heavy"
     },
     "TF_HEAVY_ASSIST_GRIND": {
@@ -1656,7 +1656,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/e120e921417f883537298d4e2eeaf2f70966ce3c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/7b164c64b67d20dfdb4b5d5046956dbdc31c6a3e.jpg",
       "hidden": false,
-      "percent": "23.9",
+      "percent": "24.0",
       "group": "Sniper"
     },
     "TF_SNIPER_KILL_RJER": {
@@ -1980,7 +1980,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/0f2837152309eba985e88d7b717788081d4d04ec.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/5eb946c02f2e981573410c972afa6f70843ff2d0.jpg",
       "hidden": false,
-      "percent": "12.6",
+      "percent": "12.7",
       "group": "Spy"
     },
     "TF_SPY_KILL_WORKING_ENGY": {
@@ -2187,7 +2187,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/d37c81f58e57028c05e205742c57039b04026559.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/3611c5090d5f7b0a3195019288660c88f0d7bb42.jpg",
       "hidden": false,
-      "percent": "19.0",
+      "percent": "19.1",
       "group": "Spy"
     },
     "TF_SPY_ACHIEVE_PROGRESS2": {
@@ -2871,7 +2871,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/c6c8ab42a02dd093f7c1efa7d1561905c70c8980.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/cdd45ac32d401c55ee14887800af6fd87ca96e7b.jpg",
       "hidden": false,
-      "percent": "10.0",
+      "percent": "10.1",
       "group": "Demoman"
     },
     "TF_DEMOMAN_FREEZECAM_RUMP": {
@@ -3051,7 +3051,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/e412ff1ef17453e495fbcb19b7bc7b706cb573b2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/25f486f24467a067b2f6e296ebae7d995667bdcf.jpg",
       "hidden": false,
-      "percent": "9.3",
+      "percent": "9.4",
       "group": "Engineer"
     },
     "TF_ENGINEER_DESTROY_SAPPERS": {
@@ -3114,7 +3114,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/b0c7488420d8831a6337cc3ab5aff9388763f22a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/d3c7c1b592257eaa09e575f469bb6c20029e9922.jpg",
       "hidden": false,
-      "percent": "17.1",
+      "percent": "17.2",
       "group": "Engineer"
     },
     "TF_ENGINEER_DISPENSER_HEAL_GROUP": {
@@ -3483,7 +3483,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/4486e7d5e04160b1c8be9036f095adce8d811185.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/4491091e6d6fff3e4139f8eaea8886e4c5b632a2.jpg",
       "hidden": false,
-      "percent": "7.8",
+      "percent": "7.9",
       "group": "Foundry"
     },
     "TF_MAPS_FOUNDRY_TELEPORT_AND_CAP": {
