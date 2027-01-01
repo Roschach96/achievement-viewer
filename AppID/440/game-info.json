@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_medic_switch_to_medic.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_medic_switch_to_medic_bw.jpg",
       "hidden": false,
-      "percent": "18.6",
+      "percent": "18.5",
       "group": "Medic"
     },
     "TF_MEDIC_SAVE_TEAMMATE": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_medic_heal_callers.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_medic_heal_callers_bw.jpg",
       "hidden": false,
-      "percent": "10.5",
+      "percent": "10.4",
       "group": "Medic"
     },
     "TF_WIN_2FORT_NOENEMYCAPS": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_win_hydro_noenemycaps.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_win_hydro_noenemycaps_bw.jpg",
       "hidden": false,
-      "percent": "10.1",
+      "percent": "10.0",
       "group": "Base Game"
     },
     "TF_WIN_DUSTBOWL_NOENEMYCAPS": {
@@ -333,7 +333,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_win_gravelpit_noenemycaps.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/tf_win_gravelpit_noenemycaps_bw.jpg",
       "hidden": false,
-      "percent": "10.4",
+      "percent": "10.3",
       "group": "Base Game"
     },
     "TF_MEDIC_EXTINGUISH_TEAMMATES": {
@@ -846,7 +846,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/5cd17769554a97947d9912c3600835eebbd70ef8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/a896644b41e2db2a13192fc9c642ec154f69a870.jpg",
       "hidden": false,
-      "percent": "13.3",
+      "percent": "13.2",
       "group": "Pyro"
     },
     "TF_HEAVY_ACHIEVE_PROGRESS1": {
@@ -882,7 +882,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/0657e8cd2acac9f8001bf6f721f7f9b23cc7dc1b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/c982e0891f5bf5bdfb01be55972fdbe25e1cbd61.jpg",
       "hidden": false,
-      "percent": "39.8",
+      "percent": "39.7",
       "group": "Heavy"
     },
     "TF_HEAVY_DEFEND_MEDIC": {
@@ -1026,7 +1026,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/7b026968cf4bc5f41b13555dba6d380843346c0d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/0b397d465f83cf17c6f67ace66a504e82a946cfb.jpg",
       "hidden": false,
-      "percent": "17.9",
+      "percent": "17.8",
       "group": "Heavy"
     },
     "TF_HEAVY_ASSIST_GRIND": {
@@ -1242,7 +1242,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/63a71f25202aab4e0637fc586db3b90e25e02fa8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/f9d2d22263a4dda1d18889e609b1ccd313e84133.jpg",
       "hidden": false,
-      "percent": "11.7",
+      "percent": "11.6",
       "group": "Scout"
     },
     "TF_SCOUT_DESTROY_BUILDINGS_BEING_BUILT": {
@@ -1269,7 +1269,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/72c96dae49cef814628b8d98ba88c46bbf5d9956.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/9768a9f1730b2bcafb28dc5e2a44aa893204bb2c.jpg",
       "hidden": false,
-      "percent": "13.7",
+      "percent": "13.6",
       "group": "Scout"
     },
     "TF_SCOUT_ACHIEVE_PROGRESS2": {
@@ -1656,7 +1656,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/e120e921417f883537298d4e2eeaf2f70966ce3c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/7b164c64b67d20dfdb4b5d5046956dbdc31c6a3e.jpg",
       "hidden": false,
-      "percent": "24.0",
+      "percent": "23.9",
       "group": "Sniper"
     },
     "TF_SNIPER_KILL_RJER": {
@@ -1980,7 +1980,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/0f2837152309eba985e88d7b717788081d4d04ec.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/5eb946c02f2e981573410c972afa6f70843ff2d0.jpg",
       "hidden": false,
-      "percent": "12.7",
+      "percent": "12.6",
       "group": "Spy"
     },
     "TF_SPY_KILL_WORKING_ENGY": {
@@ -2079,7 +2079,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/55834f9dff17c2ecee57419ba8cb8d21b8299a71.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/1d18ab18da476e864677065144a441294ef755e1.jpg",
       "hidden": false,
-      "percent": "11.2",
+      "percent": "11.1",
       "group": "Spy"
     },
     "TF_SPY_BACKSTAB_MEDIC_CHARGED": {
@@ -2187,7 +2187,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/d37c81f58e57028c05e205742c57039b04026559.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/3611c5090d5f7b0a3195019288660c88f0d7bb42.jpg",
       "hidden": false,
-      "percent": "19.1",
+      "percent": "19.0",
       "group": "Spy"
     },
     "TF_SPY_ACHIEVE_PROGRESS2": {
@@ -2223,7 +2223,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/fa58243f01ca24a6b869e6f840ecf6a1f4052ae0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/7d74930bffff0c213e7740ea927ad87e42e5a4b0.jpg",
       "hidden": false,
-      "percent": "24.0",
+      "percent": "23.9",
       "group": "Halloween"
     },
     "TF_HALLOWEEN_KILL_SCARED_PLAYER": {
@@ -2349,7 +2349,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/57c946f68558a1e0a21e20e3fdb6be7f00c49692.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/aa3d7f36172be1c248b6fb5ee56c611bcfd872ab.jpg",
       "hidden": false,
-      "percent": "19.3",
+      "percent": "19.2",
       "group": "Soldier"
     },
     "TF_SOLDIER_KILL_ENGY": {
@@ -2871,7 +2871,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/c6c8ab42a02dd093f7c1efa7d1561905c70c8980.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/cdd45ac32d401c55ee14887800af6fd87ca96e7b.jpg",
       "hidden": false,
-      "percent": "10.1",
+      "percent": "10.0",
       "group": "Demoman"
     },
     "TF_DEMOMAN_FREEZECAM_RUMP": {
@@ -3051,7 +3051,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/e412ff1ef17453e495fbcb19b7bc7b706cb573b2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/25f486f24467a067b2f6e296ebae7d995667bdcf.jpg",
       "hidden": false,
-      "percent": "9.4",
+      "percent": "9.3",
       "group": "Engineer"
     },
     "TF_ENGINEER_DESTROY_SAPPERS": {
@@ -3114,7 +3114,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/b0c7488420d8831a6337cc3ab5aff9388763f22a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/d3c7c1b592257eaa09e575f469bb6c20029e9922.jpg",
       "hidden": false,
-      "percent": "17.2",
+      "percent": "17.1",
       "group": "Engineer"
     },
     "TF_ENGINEER_DISPENSER_HEAL_GROUP": {
@@ -3168,7 +3168,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/09d911c162a5da5e94778be0db51c3d106d70027.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/cd0617091511b5726b18f422b7cb0355a0f6b37c.jpg",
       "hidden": false,
-      "percent": "11.9",
+      "percent": "11.8",
       "group": "Engineer"
     },
     "TF_ENGINEER_DESTROY_STICKIES": {
@@ -3483,7 +3483,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/4486e7d5e04160b1c8be9036f095adce8d811185.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/440/4491091e6d6fff3e4139f8eaea8886e4c5b632a2.jpg",
       "hidden": false,
-      "percent": "7.9",
+      "percent": "7.8",
       "group": "Foundry"
     },
     "TF_MAPS_FOUNDRY_TELEPORT_AND_CAP": {

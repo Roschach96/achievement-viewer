@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/990080/4f38837452e869bb533ab89385b934ebef36438c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/990080/1a65e332e7281ce256f7cab7021df7d3fdf62802.jpg",
       "hidden": true,
-      "percent": "24.1",
+      "percent": "24.2",
       "group": "Base Game"
     },
     "PFA_10": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/990080/f61b89ae8fe133a925d319112fae20077fa0dd81.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/990080/d3e3b3c319f67d37d492ccda01b127db3ed794fe.jpg",
       "hidden": true,
-      "percent": "36.2",
+      "percent": "36.3",
       "group": "Base Game"
     },
     "PFA_17": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/990080/85d39453201b471b83f75990922cf6b27f3288f2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/990080/83e680e6b560cd8201cced524b5d0d7538e3d812.jpg",
       "hidden": true,
-      "percent": "20.1",
+      "percent": "20.2",
       "group": "Base Game"
     },
     "PFA_19": {
@@ -378,7 +378,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/990080/02a9f3eeba17ae2ab4e42682167ad90160b7dd88.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/990080/e603fa6f52e5e984d35c0e0897ecda198505b193.jpg",
       "hidden": false,
-      "percent": "26.0",
+      "percent": "26.1",
       "group": "Base Game"
     },
     "PFA_43": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/990080/8513ce755ef9da6ba06ed241dad7b4faf5def123.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/990080/42a171f92cdd033c4fb6afacdae656e016398892.jpg",
       "hidden": false,
-      "percent": "31.4",
+      "percent": "31.5",
       "group": "Base Game"
     },
     "PFA_45": {

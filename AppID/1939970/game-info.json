@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/6d4e9c57ba1b5e34b6c0aa89498b9c1775d9651e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/35451f592ebc5cfc3e9a0709ac89beb3cc88aac7.jpg",
       "hidden": true,
-      "percent": "52.1",
+      "percent": "52.0",
       "group": "Base Game"
     },
     "Level_SmallTalk": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/7564ccf15fbf54b4c1e64ae0b53dd47261e1bb73.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/88f716f4705f40cc6c8057d7e6ac0c8785ab56d2.jpg",
       "hidden": true,
-      "percent": "43.9",
+      "percent": "43.8",
       "group": "Base Game"
     },
     "Level_PA2": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/b346ef0e9ca1437ad3ad46f2e1768b4083d91f64.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/e9ac8e9157b66678a1d78181673117b0ab325dff.jpg",
       "hidden": false,
-      "percent": "36.6",
+      "percent": "36.5",
       "group": "Base Game"
     },
     "PA1_ScentOfMistery": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/1e120c003d02713c747d792e67dedf48c34b7447.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/bae3dcabe598ffd32061f8dc2a46883c36647e23.jpg",
       "hidden": false,
-      "percent": "48.5",
+      "percent": "48.4",
       "group": "Base Game"
     },
     "PA1_Firestarter": {
