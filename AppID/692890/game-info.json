@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/0c2ca9e8ef30b424d2c110e086aaab3970df6910.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/4f2726106bfc6e3422bcd7ccad8429a6e687785e.jpg",
       "hidden": true,
-      "percent": "55.3",
+      "percent": "55.2",
       "group": "Base Game"
     },
     "ACT3_COMPLETED": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/bfff32232783c1c1cd5c18e0762b071229cda723.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/92df480cd334f33d8e716ee2718164efc04a6e2a.jpg",
       "hidden": false,
-      "percent": "26.9",
+      "percent": "26.8",
       "group": "Base Game"
     },
     "ENGINEER_UNLOCK": {
@@ -513,7 +513,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/674f7a5726f9cfee230e93dd20eac38c7b73b8dd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/71a5500ba7f4bce06c4a40b1539e6499e0cf01af.jpg",
       "hidden": false,
-      "percent": "27.7",
+      "percent": "27.6",
       "group": "Base Game"
     },
     "MAX_LEVEL_REACHED": {
@@ -576,7 +576,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/85a4fe531f2ab2cd6564f471c5f4b8290ac776ae.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/13fa1b96baa5ecc9c85c5c324173089093eaef97.jpg",
       "hidden": false,
-      "percent": "45.4",
+      "percent": "45.3",
       "group": "Base Game"
     },
     "RECON_FINISH_GAME": {
@@ -738,7 +738,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/5eaa52f6415f80b3135614ae12cb4f8703ab236c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/692890/edf6176ffa348a9c234d8210c8b991f712781be6.jpg",
       "hidden": false,
-      "percent": "13.7",
+      "percent": "13.6",
       "group": "Base Game"
     },
     "ENDLESS_DEATH": {

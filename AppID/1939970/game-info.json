@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/6d54d41b139e2b167b51ea22ef4144630ccedbc6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/a080a30d5341a4216aa42348fe78b22d9ec0c78e.jpg",
       "hidden": true,
-      "percent": "40.6",
+      "percent": "40.5",
       "group": "Base Game"
     },
     "Level_SaraBasement": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/5ac75d7835a063433a1277021d52743bc7bf69a5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/edd67a214002b34caf9be39722973617117e175e.jpg",
       "hidden": true,
-      "percent": "37.1",
+      "percent": "37.0",
       "group": "Base Game"
     },
     "Level_CentralPark": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/851184bf7cc98b262705727461bd62fa269d35e1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/7d54899e90da8738cc493794ad9e601cb052db39.jpg",
       "hidden": true,
-      "percent": "27.7",
+      "percent": "27.6",
       "group": "Base Game"
     },
     "Ending_EndOfDeadlyDreams": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/1febf25b40c6f720127b22b42f6dbf00e5cf086e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/91b49bb689c768d3a1f853658c8318c6ba42bb0f.jpg",
       "hidden": false,
-      "percent": "42.3",
+      "percent": "42.2",
       "group": "Base Game"
     },
     "DA1_TheGame": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/20e9eb44069773390a2370a6b2b03202b197d8f2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1939970/918489c5a1d1477776f47495f4520acde8f492e2.jpg",
       "hidden": false,
-      "percent": "39.0",
+      "percent": "38.9",
       "group": "Base Game"
     }
   },

@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/2f0b80b69dafcb84a271d904c096f0d1c379789c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/77264a9f55aa603cdfa4a01348086c415a389251.jpg",
       "hidden": false,
-      "percent": "57.4",
+      "percent": "57.3",
       "group": "Base Game"
     },
     "Upgrade_Weapon_Max": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/bd5d5ffbab41d4c7d3e52a36c2826a89e19bdc14.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/606280/e03901bdc2df940a45082f3bcaae03fc15912e57.jpg",
       "hidden": true,
-      "percent": "58.9",
+      "percent": "58.8",
       "group": "Base Game"
     },
     "Collect_HealthStone_CapacityUpgrade_4": {
